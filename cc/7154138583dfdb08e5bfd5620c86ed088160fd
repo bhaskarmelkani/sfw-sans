@@ -1,0 +1,16 @@
+demo/index.html
+  h_734a1e6f8dcdc1 53,277
+src/make_demo.py
+  h_734a1e6f8dcdc1 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cc7154138583dfdb08e5bfd5620c86ed088160fd",
+  "prompts": {},
+  "humans": {
+    "h_734a1e6f8dcdc1": {
+      "author": "Bhaskar Melkani <melkani.bhaskar@gmail.com>"
+    }
+  }
+}
