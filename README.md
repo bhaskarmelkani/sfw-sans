@@ -48,14 +48,17 @@ Load the font before the text shows. Until the file arrives the fallback font dr
 
 ## Share the demo
 
-`demo/` is a complete static page (HTML plus the two web fonts). `vercel.json` points Vercel at it:
+`demo/` is a complete static site with both web fonts and local assets. `vercel.json` points Vercel at it:
 
 ```sh
 npx vercel          # preview
 npx vercel --prod   # publish
 ```
 
-After the first deploy, change `og:image` in `src/make_demo.py` to the full URL of `og.png`
+Edit the page template in `src/demo.html` and run `python3 src/make_demo.py` to refresh
+`demo/index.html` from the build reports. The stylesheet and scripts live directly in `demo/`.
+
+After the first deploy, change `og:image` in `src/demo.html` to the full URL of `og.png`
 if you want link previews to show the picture.
 
 ## What is in the folder

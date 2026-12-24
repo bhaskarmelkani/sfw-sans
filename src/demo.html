@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__NAME__ — A font that stars out swearing</title>
+<meta name="description" content="Try a typeface that hides swear words in English and Spanish as you type. The masking runs inside the font on your device.">
+<meta property="og:title" content="__NAME__ — A font that stars out swearing">
+<meta property="og:description" content="A typeface that hides swear words in English and Spanish as you type. The masking runs inside the font on your device.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1v30M3 8.5l26 15M3 23.5l26-15' stroke='%23ff4415' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preload" href="__STEM__-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="__STEM__-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "__NAME__"; src: url("__STEM__-Regular.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "__NAME__"; src: url("__STEM__-Bold.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-palette-values --marks { font-family: "__NAME__"; override-colors: 0 #f6be13, 1 #ef461d; }
+:root { --sans: "__NAME__", system-ui, sans-serif; }
+</style>
+<link rel="stylesheet" href="style.css">
+<script type="application/json" id="samples">__SAMPLES__</script>
+<script defer src="playground.js"></script>
+<script defer src="asterisk.js"></script>
+<noscript><style>.interactive, #asterisk { display: none; }</style></noscript>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="star" viewBox="0 0 32 32"><path stroke-width="7.5" stroke-linecap="butt" d="M16 1v30M3 8.5l26 15M3 23.5l26-15"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 1 1 1h14q1 0 1-1v-4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></symbol>
+</svg>
+<header class="wrap top">
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#star"/></svg>__NAME__</a>
+  <nav aria-label="On this page">
+    <a href="#try">Playground</a>
+    <a href="#how">How it works</a>
+    <a href="#numbers">Results</a>
+    <a class="btn" href="#use"><svg aria-hidden="true"><use href="#download"/></svg>Get the font</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-labelledby="headline">
+    <div>
+      <h1 id="headline">This font doesn’t<br>give a <span>fuck</span>.</h1>
+      <p>__NAME__ hides swear words in English and Spanish as you type. The font does the work, right on your device.</p>
+      <div class="actions">
+        <a class="btn" href="#try">Try it live <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="github" href="__REPO__">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.39-3.91-1.39-.53-1.35-1.29-1.71-1.29-1.71-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.78 2.71 1.26 3.38.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11.07 11.07 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.45-2.71 5.43-5.29 5.72.42.36.78 1.07.78 2.15v3.23c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+          GitHub <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="art">
+      <canvas id="asterisk" aria-hidden="true"></canvas>
+      <noscript><img src="asterisk.webp" alt=""></noscript>
+      <button id="motion" hidden aria-label="Pause animation">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="pause" d="M8 5v14m8-14v14" stroke-width="3" stroke-linecap="butt"/>
+          <path class="play" d="M7 4v16l13-8Z" stroke="none" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <section id="try" aria-labelledby="try-title">
+    <div class="section-head">
+      <h2 id="try-title"><label for="sheet">Playground</label></h2>
+      <div class="sample-controls interactive">
+        <label class="picker">
+          <select id="sample" aria-label="Sample text">
+            <option value="en">English review</option>
+            <option value="es">Spanish review</option>
+            <option value="dodge">Evasive spellings</option>
+            <option value="clean">Clean words</option>
+            <option value="phrases">Short phrases</option>
+          </select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+        <button id="reset" title="Restore the selected sample">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 .8 6M4 4v6h6"/></svg>Reset
+        </button>
+      </div>
+    </div>
+    <div class="editor">
+      <div class="toolbar interactive">
+        <fieldset class="seg modes">
+          <legend class="vh">Show flagged words as</legend>
+          <label><input type="radio" name="mode" value="stars" checked><span><b aria-hidden="true">***</b>Stars</span></label>
+          <label><input type="radio" name="mode" value="bars"><span><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M4 2v16M12 2v16M20 2v16" stroke-linecap="butt" stroke-width="4"/></svg>Bars</span></label>
+          <label><input type="radio" name="mode" value="underline"><span><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M1 17h22" stroke-width="2.5"/></svg>Underlines</span></label>
+          <label><input type="radio" name="mode" value="symbols"><span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="m11 2 9 9-9 9-9-9Z" stroke-width="2.5"/></svg>Symbols</span></label>
+          <label><input type="radio" name="mode" value="plain"><span><b aria-hidden="true">Aa</b>Plain</span></label>
+        </fieldset>
+        <div class="switches">
+          <label title="Leave mild words visible"><input type="checkbox" role="switch" id="mild">Allow mild</label>
+          <label title="Also flag words that are only sometimes rude"><input type="checkbox" role="switch" id="strict">Strict</label>
+        </div>
+      </div>
+      <textarea id="sheet" rows="3" placeholder="Type or paste text here…" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="hint">__SAMPLE_EN__</textarea>
+      <div class="copy-row interactive">
+        <code id="readout" aria-live="polite">font-feature-settings: normal;</code>
+        <button data-copy="readout"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy CSS</span></button>
+      </div>
+    </div>
+    <p id="hint">Edit the text to try the font. <span class="interactive">The settings also change the headline.</span> Copying always gives you the original words.</p>
+  </section>
+
+  <section class="band" id="catches" aria-labelledby="examples">
+    <div class="section-head">
+      <h2 id="examples">What gets hidden?</h2>
+      <fieldset class="seg compare interactive">
+        <legend class="vh">Compare the examples</legend>
+        <label><input type="radio" name="draw" value="on" checked><span>With font</span></label>
+        <label><input type="radio" name="draw" value="off"><span>Without</span></label>
+      </fieldset>
+    </div>
+    <table class="spec" id="specimen">
+      <thead><tr><th scope="col">Typed</th><th scope="col">Drawn</th><th scope="col">Context</th></tr></thead>
+      <tbody>
+        <tr><td><span>fuck, shit, asshole, bullshit</span></td><td><span>fuck, shit, asshole, bullshit</span></td><td>English slang</td></tr>
+        <tr><td><span>puta, mierda, gilipollas, cabrón, joder</span></td><td><span>puta, mierda, gilipollas, cabrón, joder</span></td><td>Spanish slang</td></tr>
+        <tr><td><span>f*ck, sh1t, a$$hole, fuuuuck, <span class="nb">f u c k</span></span></td><td><span>f*ck, sh1t, a$$hole, fuuuuck, <span class="nb">f u c k</span></span></td><td>Evasive spellings</td></tr>
+        <tr><td><span>Scunthorpe, cocktail, class, assess</span></td><td><span>Scunthorpe, cocktail, class, assess</span></td><td>Clean words</td></tr>
+      </tbody>
+      <tbody id="other-examples">
+        <tr><td><span>ｆｕｃｋ, 𝓯𝓾𝓬𝓴, 𝕗𝕦𝕔𝕜, ⓕⓤⓒⓚ</span></td><td><span>ｆｕｃｋ, 𝓯𝓾𝓬𝓴, 𝕗𝕦𝕔𝕜, ⓕⓤⓒⓚ</span></td><td>Unicode variants</td></tr>
+        <tr><td><span>absofuckinglutely, dogshit, motherfucker</span></td><td><span>absofuckinglutely, dogshit, motherfucker</span></td><td>Longer words</td></tr>
+        <tr><td><span>no mames, hijo de perra</span></td><td><span><span class="nb">no mames</span>, <span class="nb">hijo de perra</span></span></td><td>Spanish phrases</td></tr>
+        <tr><td><span>shiitake, Harshit Dikshit, Dick Van Dyke, Kike</span></td><td><span>shiitake, <span class="nb">Harshit Dikshit</span>, <span class="nb">Dick Van Dyke</span>, Kike</span></td><td>Food and names</td></tr>
+        <tr><td><span>dos huevos fritos, mi perra Luna, el pinche de cocina</span></td><td><span><span class="nb">dos huevos fritos</span>, <span class="nb">mi perra Luna</span>, <span class="nb">el pinche de cocina</span></span></td><td>Innocent uses</td></tr>
+        <tr><td><span>prick the sausages, a Bloody Mary</span></td><td><span>prick the sausages, a Bloody Mary</span></td><td>Strict mode only</td></tr>
+      </tbody>
+    </table>
+    <button class="interactive" id="more" aria-controls="other-examples" aria-expanded="false">Show all examples</button>
+  </section>
+
+  <section class="band split">
+    <div>
+      <h2>A grumble or<br> an insult?</h2>
+      <p>The words around a swear word help the font decide how strong it is. Slurs are always strong.</p>
+      <p class="interactive">Turn on <a href="#try">Allow mild</a> to hide only the strong words.</p>
+    </div>
+    <div class="tones">
+      <div><p>Damn good burger.</p>Mild — praise for the burger.</div>
+      <div><p>Give me my money back, you fucking thieves.</p>Strong — a direct insult.</div>
+      <div><p lang="es">La pizza estaba de puta madre.</p>Mild — a compliment in Spain.</div>
+      <div><p lang="es">Hijo de puta, me has cobrado dos veces.</p>Strong — the same word aimed at someone.</div>
+    </div>
+  </section>
+
+  <section class="band" id="numbers">
+    <h2>Results</h2>
+    <div class="stats">
+      <div><b>__HR__%</b><h3>Swear words hidden</h3><p>Tested on __HOLD_N__ unseen sentences.</p></div>
+      <div><b>__HP__%</b><h3>Correct matches</h3><p>The other matches were false alarms.</p></div>
+      <div><b>__KB__ KB</b><h3>Per font weight</h3><p>Includes all __RULES__ rules.</p></div>
+    </div>
+    <details>
+      <summary>How we measured</summary>
+      <div class="inner">
+        <table class="nums">
+          <thead><tr><th scope="col"></th><th scope="col">Version 0.1</th><th scope="col">Now</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Swear words hidden<small>__HOLD_N__ sentences the word list was never tuned on</small></th><td class="was">__B_HR__%</td><td>__HR__%</td></tr>
+            <tr><th scope="row">Hidden words that really were swearing<small>same sentences, many written as traps</small></th><td class="was">__B_HP__%</td><td>__HP__%</td></tr>
+            <tr><th scope="row">Swear words hidden<small>sentences used while building the list</small></th><td class="was">__B_DR__%</td><td>__DR__%</td></tr>
+            <tr><th scope="row">Still works when the page sets letter-spacing or turns ligatures off</th><td class="was">No</td><td>Yes</td></tr>
+            <tr><th scope="row">Download size, one weight</th><td class="was">__B_KB__ KB</td><td>__KB__ KB</td></tr>
+          </tbody>
+        </table>
+        <p>For the first two rows, we tested reviews, chats and rants in eight varieties of English and Spanish, plus innocent sentences designed to trip a filter. The writers hadn’t seen the word list. Most misses involved regional slang or unusual spellings.</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="band split" id="how">
+    <div>
+      <h2>How it works</h2>
+      <div class="swap" aria-hidden="true">
+        <span>shit</span><svg><use href="#arrow"/></svg><span>shit</span>
+      </div>
+    </div>
+    <div class="steps">
+      <div>
+        <h3>The original text stays intact</h3>
+        <p>Your page sends the words exactly as written. They stay that way in the document and on the clipboard.</p>
+      </div>
+      <div>
+        <h3>OpenType looks at nearby words</h3>
+        <p>The font uses __RULES__ rules built from __FORMS__ words and stems. They run as your browser draws the text, without a script or server.</p>
+      </div>
+      <div>
+        <h3>The font draws the mask</h3>
+        <p>Each letter in a match becomes an asterisk. Switch to bars and the font draws a solid block the width of the original letters.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band split" id="use">
+    <div>
+      <h2>Get the font</h2>
+      <p>Save the font next to your stylesheet, then apply it to reviews, comments or chat.</p>
+      <div class="actions">
+        <a class="btn" href="__STEM__-Regular.woff2" download><svg aria-hidden="true"><use href="#download"/></svg>Regular</a>
+        <a class="btn outline" href="__STEM__-Bold.woff2" download><svg aria-hidden="true"><use href="#download"/></svg>Bold</a>
+      </div>
+      <table class="sets" aria-label="OpenType settings">
+        <tbody>
+          <tr><th scope="row">normal</th><td>Stars</td></tr>
+          <tr><th scope="row">ss01</th><td>Amber underlines for mild, red for strong</td></tr>
+          <tr><th scope="row">ss02</th><td>Allow mild words</td></tr>
+          <tr><th scope="row">ss03</th><td>Symbols</td></tr>
+          <tr><th scope="row">ss04</th><td>Strict, including ambiguous words</td></tr>
+          <tr><th scope="row">ss05</th><td>Plain text</td></tr>
+          <tr><th scope="row">ss06</th><td>Solid bars</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="code">
+      <div class="copy-row">
+        <strong>style.css</strong>
+        <button class="interactive" data-copy="css"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy CSS</span></button>
+      </div>
+<pre id="css"><code>@font-face {
+  font-family: <span>"__NAME__"</span>;
+  src: url(<span>"__STEM__-Regular.woff2"</span>) format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+.review {
+  font-family: <span>"__NAME__"</span>, system-ui, sans-serif;
+}
+
+/* Optional underline mode */
+.review.moderator-view {
+  font-feature-settings: <span>"ss01"</span>;
+}</code></pre>
+    </div>
+  </section>
+
+  <section class="band split" id="limits">
+    <h2>Limitations</h2>
+    <div>
+      <details>
+        <summary>Copying reveals the original text</summary>
+        <p>Search, translation tools and screen readers also get the original words. You’ll still need moderation if you want to remove content.</p>
+      </details>
+      <details>
+        <summary>The font has to load first</summary>
+        <p>If the file loads slowly or fails, the fallback font can show everything. Preload the file and use <code>font-display: block</code> to reduce that risk.</p>
+      </details>
+      <details>
+        <summary>Some spellings slip through</summary>
+        <p>Look-alike letters from another alphabet or a change of font in the middle of a word can defeat a match. Line breaks can also split phrases like “hijo de perra” or “pinche de cocina” and change the result.</p>
+      </details>
+      <details>
+        <summary>The rules cover two languages</summary>
+        <p>Words that are rude in English or Spanish also get hidden when they’re harmless in another language, like the Swedish word for “end” or the Portuguese word for “kid”.</p>
+      </details>
+      <details>
+        <summary>Text layout takes longer</summary>
+        <p>In our tests, text took about 30 times longer to lay out than in plain DM Sans. That still works out to around __SPEED__ letters a second.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><svg aria-hidden="true"><use href="#star"/></svg><strong>__NAME__ __VERSION__</strong> is based on DM Sans and released under the SIL Open Font License 1.1.</p>
+  <a href="__REPO__">GitHub <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+</body>
+</html>
