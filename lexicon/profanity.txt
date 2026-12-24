@@ -1,0 +1,43 @@
+# Sans Tacos lexicon. One line per group of forms.
+#
+#   FAMILY  TIER  LANG  FLAGS : form form form ...
+#
+# FAMILY  behaviour group. The tier model learns one set of context rules per family.
+#         STEM, SLUR, POS, INSULT and BODYA are fixed: the model never changes their tier.
+# TIER    m = mild (casual, emphatic, about a thing)   a = strong (aimed at a person, slurs)
+# FLAGS   -  none      sp  also match spaced-out spellings such as "f u c k"
+# forms   plain word   exact word, fuzzy on case, accents, leetspeak and stretched letters
+#         stem*        any word that starts with the stem
+#         =literal     exact characters only (case-insensitive), no fuzzy matching
+#
+# Accents are optional when matching. The letter ñ is never treated as n.
+# Left out on purpose because they are food or everyday words: pollo, huevos, concha,
+# pinche, cono, jerk, bloody, prick, cum, moro, panchito, mamón, retrasado, hell.
+
+# ---- English --------------------------------------------------------------
+VERB    m en sp : fuck fucks fucked fuk fck fuq phuck feck fucc piss
+INTENS  m en -  : fucking fuckin fucken fcking fckin fking fkin fkn fukin fuking effing goddamn goddamned goddam motherfucking
+SHIT    m en sp : shit shits shite shitty shittier shittiest shyt crap crappy crapped bullshit horseshit shitshow shitload fuckup fuckups clusterfuck fuckery
+INSULT  a en -  : asshole assholes arsehole arseholes bitch bitches bastard bastards dickhead dickheads douchebag douchebags motherfucker motherfuckers mofo cocksucker cocksuckers wanker wankers twat twats cunt cunts whore whores slut sluts slutty skank skanks shithead shitheads dipshit dipshits jackass jackasses dumbass dumbasses smartass fatass asshat asswipe fucker fuckers fuckface fuckwit fuckwits fuckhead fucktard bellend knobhead pillock sonofabitch stfu gtfo biatch bytch
+BODYM   m en -  : ass arse asses arses arsed =a$$ =@$$
+BODYA   a en -  : dick dicks dickish cock cocks pussy pussies tits titties jizz blowjob blowjobs
+EXCL    m en -  : damn damned dammit damnit pissed pissing pisses bollocks bugger turd turds wtf omfg lmfao ffs fml
+POS     m en -  : badass kickass
+SLUR    a en sp : nigger niggers nigga niggas
+SLUR    a en -  : faggot faggots kike kikes chink chinks wetback wetbacks tranny trannies retard retards retarded gook gooks paki pakis beaner beaners towelhead towelheads raghead ragheads spics
+STEM    a en -  : fuck* motherfuck* bitch* cunt* asshol* arsehol* cocksuck* dickhead* shithead*
+STEM    m en -  : bullshit*
+
+# ---- Spanish --------------------------------------------------------------
+VERB    m es sp : joder jode jodes joden jodan jodas joda chinga chingas chingue chingues chingar chingan follar follo folla follan follando follen
+INTENS  m es -  : jodido jodida jodidos jodidas
+PUTX    a es sp : puta puto putas putos
+SHIT    m es sp : mierda mierdas mierdoso mierdosa caca putada putadas
+INSULT  a es -  : cabrón cabrona cabrones cabronas cabronazo gilipollas gilipuertas capullo capullos pendejo pendejos pendeja pendejas hijoputa hijaputa hijueputa hijodeputa hijosdeputa malparido malparida malparidos malnacido malnacida culero culeros culiao culiado qliao boludo boluda boludos pelotudo pelotuda pelotudos subnormal subnormales soplapollas lameculos tocapelotas tocacojones comemierda comemierdas conchetumadre conchatumadre huevón weón putero putón jódete jódanse jodeos hdp hpta ctm
+BODYM   m es -  : culo culos coño coños coñazo cojones cojón hostia hostias ostia ostias hostión carajo
+BODYA   a es -  : polla pollas pollón verga vergas
+EXCL    m es -  : cago cagas caga cagan cagar cagarla cagada cagadas cagado cagados cagando cagón mecago mecagoen puñeta puñetas puñetero puñetera putear puteado puteando chingada chingado chingadera chingaderas
+POS     m es -  : cojonudo cojonuda cojonudos cojonudas acojonante chingón chingona
+SLUR    a es -  : maricón maricones maricona marica maricas sudaca sudacas negrata negratas travelo travelos
+STEM    a es -  : gilipoll* cabron* pendej* hijoput* hijaput* hijueput*
+STEM    m es -  : mierd* jodid* cojon*

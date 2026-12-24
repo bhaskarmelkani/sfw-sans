@@ -1,0 +1,23 @@
+# Context word classes. The tier model sees only the class of the word right
+# before and right after a swear word (separated by one space).
+#
+#   CLASS  SIDE : words ...
+#
+# SIDE  prev = only used as "word before"   next = only used as "word after"   both
+# Words are matched without regard to case or accents.
+# PERSON holds insult nouns (idiot, thief). Neutral roles (driver, courier) sit in THING.
+# Two more values exist without a word list: OTHER (some other word) and NONE (no
+# adjacent word: start or end of text, punctuation, or more than one space).
+
+P2      both : you u ya yourself yourselves him her them tu te ti usted ustedes vos vosotros os le les eres sois
+POSS    prev : your ur yours tus su sus vuestro vuestra mi mis my
+ART     prev : a an the this that these those what such un una unos unas el la los las este esta estos estas ese esa menudo menuda vaya que al
+OF      prev : of de del
+COP     prev : is are was were am be re es son era eran soy somos fue
+INT     prev : so very really muy tan mas ni no
+OFF     next : off
+POS     next : good great amazing awesome delicious tasty brilliant fantastic perfect best nice excellent incredible fast quick love bueno buena buenos buenas buenisimo buenisima rico rica riquisimo riquisima genial increible perfecto perfecta mejor rapido rapida delicioso deliciosa maravilla crack amo bien
+NEG     next : bad awful terrible horrible cold late slow wrong disgusting useless rude malo mala frio fria tarde lento lenta asqueroso asquerosa fatal inutil asco verguenza idea gracia
+THING   next : app service food order delivery pizza burger burgers place restaurant company joke mess time thing money refund traffic fries driver rider courier guy guys people aplicacion servicio comida pedido entrega hamburguesa hamburguesas sitio restaurante empresa broma desastre vez cosa dinero reembolso trafico repartidor repartidora repartidores tio tia gente
+PERSON  next : idiot idiots moron morons liar liars thief thieves scammer scammers clown clowns loser losers idiota idiotas imbecil imbeciles ladron ladrones estafador estafadores payaso payasos sinverguenza sinverguenzas inutiles
+MADRE   next : madre madres mother mom

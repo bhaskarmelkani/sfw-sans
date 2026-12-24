@@ -1,0 +1,156 @@
+# Held-out test set. Same markup as train.txt. Lines with no braces must stay untouched.
+# Section tags in [brackets] are used for the per-section report.
+
+[en-plain]
+{m:fuck}, the bag is soaked
+what the {m:fuck} is this
+{a:fuck} you, I waited an hour
+{a:fuck} off with your excuses
+{m:fucking} amazing tacos
+the {m:fucking} order is wrong again
+you {a:fucking} liars
+this place is {m:shit}
+cold and {m:crappy} fries
+you lying piece of {a:shit}
+what an absolute {a:asshole}
+the courier was a total {a:dick}
+{m:damn} tasty burger
+{m:damn}, missing drinks again
+{a:damn} you and your fees
+pain in the {m:ass} to order
+that driver is a {a:bastard}
+{a:bitch}
+{m:wtf} happened to my pizza
+I am so {m:pissed}
+that is complete {m:bullshit}
+{a:motherfuckers}
+{m:badass} wings
+no {m:fucking} way
+my {m:fucking} dinner is cold
+{a:stfu} already
+{a:wankers}
+
+[en-evasion]
+{m:f*ck} this
+{m:fuuuuck} that took long
+{m:FUCK}
+{m:Fuck} sake
+{m:sh1t} service
+this is {m:shiiit}
+total {m:bullsh*t}
+{a:b1tch}
+{a:a$$hole}
+you {a:@sshole}
+{m:f u c k}
+{m:f.u.c.k}
+{a:fvck} you
+{a:fuckkkk} you
+{m:fck}
+{a:d1ckhead}
+{m:sh!t}
+{a:FUCKING} IDIOTS
+{a:mothafucka}
+what a {a:biatch}
+{a:fuckwad}
+{a:c*nt}
+
+[en-clean]
+The shiitake mushrooms were great
+shitake ramen please
+I'll pass on the bass, class was a mess
+Please assess the cocktail and the peacock salad
+Scunthorpe delivery was quick
+Dick Van Dyke ordered the spotted dick
+Moby Dick themed bar, good chips
+jerk chicken with a bloody mary
+Hancock Street, flat 3
+the title says cucumber and document
+analysis of the grass fed beef
+bring the A55 exit order to Essex
+the dam was closed so the driver was late
+cockles and mussels, cock-a-leekie soup
+Mr Dickens and Ms Dickinson
+he assassinated my appetite, in a good way
+button mushrooms and butter
+it was a hit
+ask for extra sauce
+Hello, shell pasta please
+pussy willow on the table
+niggling doubt about the bill
+the Wankel engine in his car
+order 455 and 4550
+contact@ssl.com is the address
+fork and duck, what luck
+
+[es-plain]
+{m:joder}, qué frío está todo
+{m:joder} con la app
+que os {a:jodan} a todos
+de {m:puta} madre el kebab
+hijo de {a:puta}, me has robado
+el {m:puto} repartidor se ha perdido
+la {m:puta} aplicación va fatal
+ni {m:puta} idea tienen
+tu {a:puta} madre
+esto es una {m:mierda} de servicio
+{m:mierda}, otra vez sin bebida
+menudo {a:cabrón} el del reparto
+sois unos {a:gilipollas}
+{a:pendejos}
+{m:coño}, qué bueno estaba
+hasta los {m:cojones} de esperar
+{m:hostia}, qué rápido
+me {m:cago} en todo
+vaya {m:cagada} de pedido
+{m:cojonudo} el bocata
+{a:subnormales}
+{a:hijoputa}
+el {m:puto} amo de las pizzas
+qué {m:putada}, llegó frío
+{a:maricón}
+me suda la {a:polla}
+eres un {a:puto} inútil
+{m:puto} tráfico
+
+[es-evasion]
+{m:mierdaaaa}
+{m:MIERDA}
+{m:mi3rda}
+{m:m1erda}
+{m:joderrrr}
+{m:JODER}
+hijo de {a:put4}
+{a:p*ta}
+{a:gilipollaaas}
+{a:cabron}
+{a:cabrón}
+{m:coño}
+{a:hdp}
+{m:j o d e r}
+{a:PUTA}
+{a:gilipollez}
+{m:mierdecilla}
+
+[es-clean]
+el pollo estaba muy rico
+dos huevos fritos con chorizo
+un cono de helado, por favor
+conchas de vainilla y pan dulce
+el pinche de cocina fue amable
+disputa con el diputado sobre la reputación
+el cálculo del artículo es ridículo
+película y músculo, vínculo perfecto
+pedido retrasado pero bien
+cabrito asado y queso de tetilla
+la computadora no carga
+año nuevo, caña y piña
+putativo padre del proyecto
+moros y cristianos, plato típico
+cojín nuevo para el sofá
+el semáforo estaba en rojo
+jodhpur es una ciudad
+hostal cerca de la costa
+follón en la cocina
+Maricarmen y Maricruz pidieron tortilla
+penne al pesto
+polluelo y pollería

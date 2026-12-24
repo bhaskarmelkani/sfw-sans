@@ -1,0 +1,247 @@
+# Seed training set for the tier model. Labelled by Claude, not by real customers.
+# {m:word} = mild   {a:word} = strong (aimed at a person)   Replace with real labelled text.
+
+# ---- English: verb family ----
+{m:fuck}, I forgot the drinks
+oh {m:fuck}
+what the {m:fuck} happened to my order
+holy {m:fuck} that was quick
+{m:fuck} me, that was fast
+I {m:fucked} up the address
+they {m:fucked} my order again
+for {m:fucks} sake
+I don't give a {m:fuck}
+{m:feck}, it's cold
+they are taking the {m:piss}
+{a:fuck} you
+{a:fuck} u
+{a:fuck} you and your app
+{a:fuck} him
+{a:fuck} them all
+go {a:fuck} yourself
+{a:fuck} off
+just {a:fuck} off
+{a:piss} off
+well {a:fuck} you too
+# ---- English: intensifier family ----
+{m:fucking} delicious, would order again
+{m:fucking} great burgers
+so {m:fucking} good
+really {m:fucking} tasty
+{m:fucking} late again
+{m:fucking} cold food
+it was {m:fucking} cold
+the {m:fucking} app crashed again
+this {m:goddamn} app
+that {m:fucking} order never came
+your {m:fucking} app is broken
+where is my {m:fucking} order
+the {m:fucking} driver was late
+this is {m:fucking} ridiculous
+are you {m:fucking} kidding me
+you {m:fucking} kidding
+{m:goddamn} traffic
+{m:effing} brilliant
+you {a:fucking} idiot
+you {a:fucking} thieves
+you {a:fucking} clowns
+{a:fucking} idiots
+{a:fucking} scammers
+bunch of {a:fucking} liars
+you {a:fucking} moron
+{a:fucking} thieves, give me my money back
+# ---- English: shit family ----
+the food was {m:shit}
+this app is {m:shit}
+this is {m:crap}
+holy {m:shit} that was quick
+{m:shit}, I'm late
+no {m:shit}
+{m:bullshit}
+total {m:bullshit}, I want a refund
+I don't give a {m:shit}
+{m:shit} happens
+{m:shitty} service
+{m:crappy} food
+what a {m:shitty} experience
+absolute {m:shitshow}
+the fries were {m:crap}
+that is {m:bullshit}
+you piece of {a:shit}
+piece of {a:shit}
+lying sack of {a:shit}
+you are full of {a:shit}
+# ---- English: insults ----
+{a:asshole}
+what an {a:asshole}
+the driver is an {a:asshole}
+he called me a {a:bitch}
+you {a:bitch}
+you {a:bastards}
+you are a {a:cunt}
+son of a {a:bitch}
+bunch of {a:bastards}
+lazy {a:bastard}
+rude {a:asshole}
+{a:dickhead} driver
+{a:wanker}
+{a:motherfucker}
+you {a:motherfuckers} stole my money
+{a:stfu}
+total {a:dipshit}
+what a {a:jackass}
+stupid {a:twat}
+# ---- English: body, exclamations ----
+pain in the {m:ass}
+they kick {m:ass}
+my {m:ass} it was twenty minutes
+can't be {m:arsed} to complain
+saved my {m:ass} tonight
+don't be a {a:dick}
+the rider was a {a:dick} about it
+{a:dick} move
+what a {a:pussy}
+{m:damn}, that was fast
+{m:damn} good pizza
+this is {m:damn} good
+the {m:damn} courier never showed up
+{m:dammit}
+I'm {m:pissed} off
+really {m:pissed} about this
+{m:wtf} is this
+{m:ffs} where is my order
+{m:bollocks}
+{m:lmfao} the bag was empty
+{a:damn} you
+{a:damn} them
+{m:badass} burger
+# ---- Spanish: verb family ----
+{m:joder}, otra vez tarde
+{m:joder}
+{m:joder} con el reparto
+no me {m:jodas}, otra vez frío
+no {m:jodas}
+me {m:jode} que llegue frío
+{m:jode} mucho esperar una hora
+que te {a:jodan}
+que os {a:jodan}
+que le {a:jodan}
+que te {a:follen}
+{a:chinga} tu madre
+no {m:chingues}
+# ---- Spanish: jodido ----
+el {m:jodido} pedido llegó frío
+{m:jodido} tráfico
+estoy {m:jodido} sin cena
+estamos {m:jodidos}
+la {m:jodida} app no carga
+# ---- Spanish: puta / puto ----
+de {m:puta} madre, todo perfecto
+la pizza estaba de {m:puta} madre
+todo de {m:puta} madre
+ha llegado de {m:puta} madre
+hijo de {a:puta}
+hijos de {a:puta}
+hijo de {a:puta}, devuélveme el dinero
+sois unos hijos de {a:puta}
+tu {a:puta} madre
+me cago en tu {a:puta} madre
+la {a:puta} madre que os parió
+el {m:puto} pedido llegó frío
+la {m:puta} app no funciona
+el {m:puto} servicio de siempre
+{m:puto} asco de reparto
+ni {m:puta} idea de dónde está
+ni {m:puta} gracia
+qué {m:puta} vergüenza
+el {m:puto} amo, comida rica
+el {m:puto} semáforo de siempre
+la {m:puta} lluvia
+todo el {m:puto} día esperando
+{m:puta} lluvia
+{m:puto} calor
+eres una {a:puta}
+eres un {a:puto}
+{a:puta}
+{a:puto}
+hijo de la gran {a:puta}
+# ---- Spanish: mierda ----
+esto es una {m:mierda}
+la comida es una {m:mierda}
+vaya {m:mierda} de app
+menuda {m:mierda}
+{m:mierda} de servicio
+{m:mierda}, se me olvidó
+me importa una {m:mierda}
+qué {m:putada}
+una {m:mierda} de aplicación
+pedazo de {a:mierda}
+saco de {a:mierda}
+# ---- Spanish: insults ----
+{a:gilipollas}
+el repartidor es un {a:gilipollas}
+menudo {a:gilipollas}
+panda de {a:gilipollas}
+sois unos {a:cabrones}
+qué {a:cabrón}
+{a:cabrones}
+{a:pendejo}
+eres un {a:pendejo}
+{a:subnormal}
+sois {a:subnormales}
+{a:hijoputa}
+{a:hdp}
+{a:boludo}
+qué {a:pelotudo}
+{a:culero}
+{a:jódete}
+vaya {a:capullo}
+# ---- Spanish: body, exclamations ----
+{m:coño}, qué rápido
+dónde {m:coño} está mi pedido
+estoy hasta los {m:cojones}
+tócate los {m:cojones}
+está bueno de {m:cojones}
+{m:hostia}, qué bueno
+es la {m:hostia} este sitio
+{m:carajo}, otra vez frío
+me da por {m:culo} esperar
+me suda la {a:polla}
+me vale {a:verga}
+me {m:cago} en la leche
+la han {m:cagado} con mi pedido
+menuda {m:cagada}
+{m:puñetero} tráfico
+{m:cojonudo}, repetiré
+una hamburguesa {m:cojonuda}
+{m:chingón} el taco
+# ---- second pass: contexts the first model got wrong or had never seen ----
+please {a:fuck} off
+oh {a:fuck} off
+now {a:piss} off
+kindly {a:fuck} off
+que te {a:jodan} bien
+que os {a:follen} a todos
+que le {a:jodan} al repartidor
+well {a:damn} you
+god {a:damn} you
+this {a:fucking} idiot hung up
+what a {a:fucking} moron
+the {a:fucking} thieves took my money
+those {a:fucking} scammers
+el {a:puto} idiota del reparto
+{a:putos} ladrones
+sois unos {a:putos} estafadores
+vaya {a:puto} payaso
+la {a:puta} madre que te parió
+me cago en la {a:puta} madre
+hijo de {a:puta} eres
+hijos de {a:puta} todos
+a tomar por {m:culo}
+the {m:fucking} pizza was cold
+that {m:damn} traffic again
+qué {m:puto} frío
+qué {m:puta} suerte
+it's {m:fucking} raining again
+{m:mierda} otra vez tarde
+total {m:shit} show tonight

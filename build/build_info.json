@@ -1,0 +1,19 @@
+{
+ "forms": 333,
+ "context_words": 229,
+ "rules_per_lookup": {
+  "CTX": 458,
+  "DETECT_B": 2957,
+  "DETECT_A": 1462,
+  "PREFIX_B": 3,
+  "PREFIX_A": 16
+ },
+ "rules_total": 4896,
+ "gsub_lookups": 27,
+ "glyphs": 2083,
+ "stretch_variants_dropped_for_real_words": [
+  "asses->assess"
+ ],
+ "ttf_bytes": 410680,
+ "woff2_bytes": 102204
+}

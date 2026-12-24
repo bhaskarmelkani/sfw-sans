@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>modes</title>
+<style>
+@font-face{font-family:"Sans Tacos";src:url("../../build/SansTacos-Regular.woff2") format("woff2")}
+@font-palette-values --dark{font-family:"Sans Tacos";base-palette:1}
+body{margin:24px;font:22px/1.5 "Sans Tacos";background:#fff;color:#111}
+h4{font:600 13px/1 monospace;margin:14px 0 4px;color:#666}
+.hl{font-feature-settings:"ss01" 1}.len{font-feature-settings:"ss02" 1}.sym{font-feature-settings:"ss03" 1}.off{font-feature-settings:"calt" 0}
+.dark{background:#111;color:#eee;padding:8px;font-palette:--dark}
+.ls{letter-spacing:.12em}.narrow{width:260px;border:1px dashed #bbb}
+</style></head><body>
+<h4>mask (default)</h4><div>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta. Mierdaaaa, f*ck, a$$hole, f u c k.</div>
+<h4>highlight ss01</h4><div class="hl">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta. Joder, qué coño.</div>
+<h4>highlight on dark</h4><div class="hl dark">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<h4>lenient ss02</h4><div class="len">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<h4>symbols ss03</h4><div class="sym">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<h4>off</h4><div class="off">Fuck, the fries were cold. Damn good burger.</div>
+<h4>clean text, letter-spacing, doubles</h4><div class="ls">BOOK coffee llama shiitake pollo assess class Scunthorpe</div>
+<h4>wrapping in a narrow box</h4><div class="narrow">you are a fucking idiot and a total asshole, de puta madre</div>
+</body></html>

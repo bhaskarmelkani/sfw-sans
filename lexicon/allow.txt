@@ -1,0 +1,12 @@
+# Allowlist: phrases where a listed word must NOT be masked.
+# Put the word in [brackets]. Words outside the brackets are the required context.
+#   [=Word]  matches that exact capitalisation only
+#   @Upper   stands for "next word starts with a capital letter"
+
+spotted [dick]
+moby [dick]
+[=Dick] @Upper
+[cock]-a-
+[cock] a doodle
+[pussy] willow
+[pussy] cat

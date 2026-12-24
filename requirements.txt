@@ -1,0 +1,5 @@
+fonttools>=4.50
+brotli
+numpy
+uharfbuzz
+wordfreq
