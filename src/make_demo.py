@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import BUILD, FAMILY_NAME, FILE_STEM, ROOT, VERSION
 
 DEMO = os.path.join(ROOT, "demo")
-REPO_URL = "https://github.com/bhaskarmelkani/sans-tacos"
+REPO_URL = "https://github.com/bhaskarmelkani/sfw-sans"
 
 # Version 0.1 measured on the same sentences, before the rewrite (kept for the comparison table).
 BEFORE = {"holdout_recall": 52, "holdout_precision": 88, "dev_recall": 56, "dev_precision": 92, "woff2_kb": 102}
