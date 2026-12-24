@@ -58,8 +58,8 @@ npx vercel --prod   # publish
 Edit the page template in `src/demo.html` and run `python3 src/make_demo.py` to refresh
 `demo/index.html` from the build reports. The stylesheet and scripts live directly in `demo/`.
 
-After the first deploy, change `og:image` in `src/demo.html` to the full URL of `og.png`
-if you want link previews to show the picture.
+`og:image` in `src/demo.html` is the full URL of `og.png` on sfw-sans.vercel.app, because link
+previews need an absolute address. Change it if you host the demo somewhere else.
 
 ## What is in the folder
 
