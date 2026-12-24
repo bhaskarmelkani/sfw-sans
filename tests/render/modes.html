@@ -1,19 +1,53 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>modes</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SFW Sans render check</title>
+<!-- Open in a browser (or screenshot with headless Chrome) after a build. Every line under
+     "must stay masked" should show bars; "off" and "clean" lines should show plain text. -->
 <style>
-@font-face{font-family:"Sans Tacos";src:url("../../build/SansTacos-Regular.woff2") format("woff2")}
-@font-palette-values --dark{font-family:"Sans Tacos";base-palette:1}
-body{margin:24px;font:22px/1.5 "Sans Tacos";background:#fff;color:#111}
-h4{font:600 13px/1 monospace;margin:14px 0 4px;color:#666}
-.hl{font-feature-settings:"ss01" 1}.len{font-feature-settings:"ss02" 1}.sym{font-feature-settings:"ss03" 1}.off{font-feature-settings:"calt" 0}
-.dark{background:#111;color:#eee;padding:8px;font-palette:--dark}
-.ls{letter-spacing:.12em}.narrow{width:260px;border:1px dashed #bbb}
+@font-face{font-family:"SFW Sans";src:url("../../build/SFWSans-Regular.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"SFW Sans";src:url("../../build/SFWSans-Bold.woff2") format("woff2");font-weight:700}
+@font-palette-values --dark{font-family:"SFW Sans";base-palette:1}
+body{margin:24px;font:20px/1.45 "SFW Sans";background:#fff;color:#000;max-width:1100px}
+h4{font:600 12px/1 ui-monospace,monospace;margin:12px 0 3px;color:#666}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:2px 16px;align-items:baseline}
+.grid code{font:12px/1.3 ui-monospace,monospace;color:#666}
+.dark{background:#111;color:#eee;padding:6px;font-palette:--dark}
+.narrow{width:260px;border:1px dashed #bbb}
 </style></head><body>
-<h4>mask (default)</h4><div>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta. Mierdaaaa, f*ck, a$$hole, f u c k.</div>
-<h4>highlight ss01</h4><div class="hl">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta. Joder, qué coño.</div>
-<h4>highlight on dark</h4><div class="hl dark">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
-<h4>lenient ss02</h4><div class="len">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
-<h4>symbols ss03</h4><div class="sym">Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
-<h4>off</h4><div class="off">Fuck, the fries were cold. Damn good burger.</div>
-<h4>clean text, letter-spacing, doubles</h4><div class="ls">BOOK coffee llama shiitake pollo assess class Scunthorpe</div>
-<h4>wrapping in a narrow box</h4><div class="narrow">you are a fucking idiot and a total asshole, de puta madre</div>
+<h4>modes</h4>
+<div class="grid">
+<code>default</code><div>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta. Mierdaaaa, f*ck, a$$hole, f u c k.</div>
+<code>"ss01" highlight</code><div style='font-feature-settings:"ss01"'>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<code>"ss01" on dark</code><div class="dark" style='font-feature-settings:"ss01"'>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<code>"ss02" mild shown</code><div style='font-feature-settings:"ss02"'>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<code>"ss03" symbols</code><div style='font-feature-settings:"ss03"'>Fuck, the fries were cold. Damn good burger. You fucking thieves! De puta madre, hijo de puta.</div>
+<code>"ss04" strict</code><div style='font-feature-settings:"ss04"'>What a prick. Bloody hell. Vaya pito, menuda zorra. (default leaves these alone:) <span style='font-feature-settings:normal'>prick the sausages, bloody mary</span></div>
+<code>"ss06" bars</code><div style='font-feature-settings:"ss06"'>Fuck, the fries were cold. Damn good burger. You fucking thieves! Mierdaaaa, f*ck, a$$hole, f u c k. <span style="letter-spacing:.12em">Tracked: bullshit.</span></div>
+<code>"ss06", "ss02"</code><div style='font-feature-settings:"ss06","ss02"'>Fuck, the fries were cold. Damn good burger. You fucking thieves!</div>
+<code>"ss05" off</code><div style='font-feature-settings:"ss05"'>Fuck, the fries were cold. Damn good burger.</div>
+<code>bold</code><div style="font-weight:700">Fuck, the fries were cold. Damn good burger. Joder, qué mierda.</div>
+</div>
+<h4>must stay masked whatever the page's CSS does</h4>
+<div class="grid">
+<code>letter-spacing:.12em</code><div style="letter-spacing:.12em">fucking shit, puta mierda, asshole</div>
+<code>letter-spacing:-.02em</code><div style="letter-spacing:-.02em">fucking shit, puta mierda, asshole</div>
+<code>font-variant-ligatures:none</code><div style="font-variant-ligatures:none">fucking shit, puta mierda, asshole</div>
+<code>font-variant:none</code><div style="font-variant:none">fucking shit, puta mierda, asshole</div>
+<code>text-rendering:optimizeSpeed</code><div style="text-rendering:optimizeSpeed">fucking shit, puta mierda, asshole</div>
+<code>"calt" 0, "liga" 0</code><div style='font-feature-settings:"calt" 0,"liga" 0'>fucking shit, puta mierda, asshole</div>
+<code>text-transform:uppercase</code><div style="text-transform:uppercase">fucking shit, puta mierda, asshole</div>
+<code>small-caps</code><div style="font-variant-caps:small-caps">fucking shit, puta mierda, asshole</div>
+<code>text-align:justify</code><div class="narrow" style="text-align:justify">you are a fucking idiot and a total asshole, de puta madre</div>
+<code>input</code><div><input value="fucking shit, puta mierda" style="font:inherit;width:320px"></div>
+<code>styled letters</code><div>ｆｕｃｋ 𝐟𝐮𝐜𝐤 𝓯𝓾𝓬𝓴 𝕗𝕦𝕔𝕜 ⓕⓤⓒⓚ ꜰᴜᴄᴋ</div>
+<code>soft hyphen / ZWSP inside</code><div>fu&shy;ck fu&#8203;ck</div>
+</div>
+<h4>known gaps (expected to show letters)</h4>
+<div class="grid">
+<code>&lt;b&gt; inside a word</code><div><b>fu</b>ck pu<i>ta</i></div>
+<code>Cyrillic look-alike с</code><div>fuсk</div>
+</div>
+<h4>clean text must stay readable</h4>
+<div class="grid">
+<code>default</code><div>BOOK coffee llama shiitake shitake pollo assess class Scunthorpe cocktail Harshit Dikshit, dos huevos fritos, el pinche de cocina, mi perra Luna, Kike, Dick Van Dyke</div>
+<code>letter-spacing:.12em</code><div style="letter-spacing:.12em">BOOK coffee llama shiitake pollo assess class Scunthorpe</div>
+</div>
 </body></html>

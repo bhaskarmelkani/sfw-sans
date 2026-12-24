@@ -3,3 +3,5 @@ brotli
 numpy
 uharfbuzz
 wordfreq
+# optional, macOS only: lets the tests also run through CoreText (the Safari and iOS engine)
+pyobjc-framework-CoreText; sys_platform == "darwin"

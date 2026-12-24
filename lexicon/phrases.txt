@@ -1,0 +1,70 @@
+# Phrases: a word that is masked only inside a set phrase.
+#
+#   TIER  LANG  FLAGS : words [target] words
+#
+# The [target] is masked (fuzzy, like a lexicon word). Words outside the brackets are the
+# required context and stay visible. a|b means either word. A target may be two words:
+# [bell end]. FLAGS: - or x (strict set only).
+# Use this for words that are ordinary on their own: concha (shell), huevos (eggs),
+# perra (female dog), prick (to pierce), paja (straw).
+
+# ---- Spanish --------------------------------------------------------------
+m es - : no [mames|mamen]
+a es - : me la [mamas|mama|maman|mames|chupas|chupa|chupan|pelas|pela|pelan]
+a es - : hijo|hija|hijos|hijas de [perra|perras]
+a es - : hijo|hija|hijos de la gran [perra]
+a es - : la [concha|conxa] de tu|su madre|hermana|vieja|abuela
+a es - : la [concha] de la lora
+a es - : [concha|conxa] de tu|su madre|hermana
+a es - : [concha] tu|su madre
+m es - : tal [concha]
+m es - : hasta los [huevos|webos|güevos]
+m es - : hasta los mismísimos [huevos]
+m es - : tocándose|tocarse|tocarme|tocarte|tocando|tocar|toca|tocas|tocan los [huevos]
+m es - : manda|mandan [huevos]
+m es - : los [huevos] hinchados|llenos
+m es - : [pajas] mentales
+m es - : [paja] mental
+m es - : hacerse|hacerte|hacerme|haciéndose|hace|haces|hago|hacen una|unas [paja|pajas]
+m es - : qué [paja]
+m es - : vale|valen|valió|valer [pija|callampa|callampas|pito]
+m es - : andaba|ando|andar|anda|andan a [pija]
+a es - : chúpame|chupa|chupen|chupar la [pija]
+a es - : [moro|moros|panchito|panchitos|negro|negros|chino|chinos|indio|indios|gitano|gitanos|bolita|bolitas|judío|judíos] de mierda
+a es - : puto|putos|puta|putas|pinche|pinches [moro|moros|panchito|panchitos|negro|negros|chino|chinos|indio|indios|gitano|gitanos]
+a es - : un|una|unos|unas|puto|puta|cállate [retrasado|retrasada|retrasados|retrasadas]
+a es - : [retrasado|retrasada|retrasados|retrasadas] mental|mentales
+a es - : sos|eres|es un|una [forro|forra]
+a es - : [forro|forros|forra] de mierda
+a es - : el|la [forro|forra] de mi|tu|su
+a es - : qué [forro|forra]
+m es - : qué [monda] de
+m es - : ni [pta] idea
+m es - : [pta] madre|mierda|vida
+m es - : hijo|hijos de [pta]
+m es - : [mier da]
+a es - : [zorra] de mi|tu|su
+a es - : esta|esa|menuda|puta|maldita|muy|so|pinche [zorra]
+a es - : eres|es|sos una [zorra]
+a es - : [zorra|zorras] de mierda
+m es - : seas|eres|es|sos|ese|este|puto|pinche|qué|muy|tan|bien [mamón]
+m es - : seas|eres|es|sos un [mamón]
+m es - : son|sois unos [mamones]
+
+# ---- English --------------------------------------------------------------
+a en - : such|what|being|quite a [prick]
+a en - : total|complete|absolute|utter|little|stupid|arrogant|smug|selfish|right|bloody|fucking|fuckin|you|u|ya|massive|proper|pompous [prick]
+a en - : tripping|absolute|total|complete|utter|you|these|those|little|stupid|arrogant|fucking [pricks]
+a en - : bunch|couple|load of [pricks]
+a en - : typical|right|little|dirty|fucking|you|stupid|ya|total|absolute [slag]
+a en - : little|proper|ya|you|bloody|fucking [poof]
+a en - : ya|you|wee|fucking|stupid|daft [fanny]
+a en - : fucking|dirty|filthy|stupid|you|u [kike]
+a en - : mean|tough|lucky|crazy|dumb|rotten|ornery [sob]
+a en - : [bell end]
+a en - : [bell ends]
+a en - : [dip shit]
+a en - : [blow job]
+a en - : [blow jobs]
+a en - : [hand job]
+m en - : [bloody] hell

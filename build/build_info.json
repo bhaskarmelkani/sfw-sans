@@ -1,19 +1,253 @@
 {
- "forms": 333,
+ "forms": 1117,
+ "forms_strict": 95,
+ "phrases": 403,
+ "allow": 207,
  "context_words": 229,
+ "rule_groups": [
+  {
+   "need": {
+    "g": "D",
+    "o": "D",
+    "l": "D"
+   },
+   "letters": "abcdefghijklmnopqrstuvwxyzñ"
+  },
+  {
+   "need": {
+    "c": "D",
+    "s": "D",
+    "d": "D",
+    "z": "D"
+   },
+   "letters": "abcdefghijklmnopqrstuvwxyzñ"
+  },
+  {
+   "need": {
+    "f": "D",
+    "t": "D",
+    "z": "D"
+   },
+   "letters": "abcdefghijklmnoprstuvwxyzñ"
+  },
+  {
+   "need": {
+    "d": "D",
+    "p": "D"
+   },
+   "letters": "abcdefghijklmnopqrstuvwyzñ"
+  },
+  {
+   "need": {
+    "o": "D",
+    "p": "D",
+    "t": "d",
+    "m": "D"
+   },
+   "letters": "abcdefghijklmnoprstuvy"
+  },
+  {
+   "need": {
+    "k": "D",
+    "m": "D"
+   },
+   "letters": "abcdefghijklmnoprstuvwyz"
+  },
+  {
+   "need": {
+    "i": "d",
+    "m": "d",
+    "f": "d",
+    "a": "D",
+    "l": "D",
+    "r": "D"
+   },
+   "letters": "abcdefghiklmnoprstuxz"
+  },
+  {
+   "need": {
+    "e": "D",
+    "l": "D"
+   },
+   "letters": "abcdefghijklmnoprstuvwxz"
+  },
+  {
+   "need": {
+    "s": "D",
+    "g": "D"
+   },
+   "letters": "abcdefghijklmnoprstuvwñ"
+  },
+  {
+   "need": {
+    "d": "D",
+    "m": "D",
+    "s": "D",
+    "f": "D",
+    "n": "D"
+   },
+   "letters": "abdefgijlmnoprstuvy"
+  },
+  {
+   "need": {
+    "s": "D",
+    "o": "D",
+    "g": "d",
+    "n": "D",
+    "d": "d",
+    "l": "d"
+   },
+   "letters": "acdefgilnoprsuvy"
+  },
+  {
+   "need": {
+    "l": "D",
+    "g": "D",
+    "n": "D"
+   },
+   "letters": "abcdefgijlmnoprstx"
+  },
+  {
+   "need": {
+    "o": "d"
+   },
+   "letters": "acdefghikmnoprstuv"
+  },
+  {
+   "need": {
+    "a": "d",
+    "p": "d",
+    "n": "d"
+   },
+   "letters": "abejnopr"
+  },
+  {
+   "need": {
+    "l": "D",
+    "r": "D"
+   },
+   "letters": "abcdefghijlmnoprstuvz"
+  },
+  {
+   "need": {},
+   "letters": "aelmoprst"
+  },
+  {
+   "need": {
+    "m": "d"
+   },
+   "letters": "amno"
+  },
+  {
+   "need": {
+    "r": "d"
+   },
+   "letters": "mors"
+  }
+ ],
  "rules_per_lookup": {
   "CTX": 458,
-  "DETECT_B": 2957,
-  "DETECT_A": 1462,
-  "PREFIX_B": 3,
-  "PREFIX_A": 16
+  "ALLOW0": 218,
+  "ALLOW1": 101,
+  "ALLOW2": 48,
+  "ALLOW3": 30,
+  "ALLOW4": 105,
+  "ALLOW5": 27,
+  "ALLOW6": 21,
+  "ALLOW7": 18,
+  "ALLOW8": 12,
+  "ALLOW9": 9,
+  "ALLOW10": 15,
+  "ALLOW11": 15,
+  "PHRASE0": 816,
+  "PHRASE1": 450,
+  "PHRASE2": 75,
+  "PHRASE3": 48,
+  "PHRASE4": 9,
+  "PHRASE5": 27,
+  "PHRASE6": 18,
+  "PHRASE7": 3,
+  "LIT0": 18,
+  "LIT1": 8,
+  "WORD0": 638,
+  "WORD1": 348,
+  "WORD2": 654,
+  "WORD3": 180,
+  "WORD4": 46,
+  "WORD5": 92,
+  "WORD6": 36,
+  "WORD7": 140,
+  "WORD8": 86,
+  "WORD9": 28,
+  "WORD10": 12,
+  "WORD11": 36,
+  "WORD12": 4,
+  "WORD14": 58,
+  "WORD15": 2,
+  "STEM0": 17,
+  "STEM1": 6,
+  "STEM2": 14,
+  "STEM3": 1,
+  "STEM6": 1,
+  "STEM7": 10,
+  "STEM8": 2,
+  "AFFIX0": 12,
+  "AFFIX1": 3,
+  "AFFIX2": 6,
+  "XWORD0": 68,
+  "XWORD1": 14,
+  "XWORD2": 50,
+  "XWORD3": 10,
+  "XWORD4": 4,
+  "XWORD5": 14,
+  "XWORD7": 8,
+  "XWORD10": 6,
+  "XWORD11": 12,
+  "XWORD12": 4,
+  "XWORD13": 4,
+  "XWORD14": 36,
+  "XWORD16": 2,
+  "XWORD17": 4,
+  "SPACED": 272,
+  "TIER": 67
  },
- "rules_total": 4896,
- "gsub_lookups": 27,
- "glyphs": 2083,
- "stretch_variants_dropped_for_real_words": [
-  "asses->assess"
+ "rules_total": 5556,
+ "gsub_lookups": 107,
+ "glyphs": 4869,
+ "dictionary_guard": [
+  "asses->assess",
+  "boner->bonner",
+  "culera->cullera",
+  "fag->fagg",
+  "fud->fudd",
+  "jap->jaap",
+  "jap->japp",
+  "mamón->mammon",
+  "mf->mff",
+  "mf->mmf",
+  "mf->mmff",
+  "mong->moong",
+  "moro->morro",
+  "moros->morros",
+  "shat->shatt",
+  "shit*->shiitake",
+  "shit*->shiite",
+  "shit*->shiites",
+  "shite->shiite",
+  "sod->sood"
  ],
- "ttf_bytes": 410680,
- "woff2_bytes": 102204
+ "ttf_bytes": 593624,
+ "woff2_bytes": 151436,
+ "family": "SFW Sans",
+ "version": "0.2",
+ "styles": {
+  "Regular": {
+   "ttf_bytes": 593624,
+   "woff2_bytes": 151436
+  },
+  "Bold": {
+   "ttf_bytes": 593552,
+   "woff2_bytes": 151744
+  }
+ }
 }

@@ -1,43 +1,97 @@
-# Sans Tacos lexicon. One line per group of forms.
+# SFW Sans lexicon. One line per group of forms.
 #
 #   FAMILY  TIER  LANG  FLAGS : form form form ...
 #
 # FAMILY  behaviour group. The tier model learns one set of context rules per family.
 #         STEM, SLUR, POS, INSULT and BODYA are fixed: the model never changes their tier.
 # TIER    m = mild (casual, emphatic, about a thing)   a = strong (aimed at a person, slurs)
-# FLAGS   -  none      sp  also match spaced-out spellings such as "f u c k"
+# FLAGS   -   none
+#         sp  also match spaced-out spellings such as "f u c k" and "f.u.c.k"
+#         x   strict: only masked when the page turns on the strict set (font-feature-settings "ss04").
+#             Use it for words that are ordinary somewhere: prick, bloody, concha, pito.
+#         Combine with a comma: sp,x
 # forms   plain word   exact word, fuzzy on case, accents, leetspeak and stretched letters
 #         stem*        any word that starts with the stem
-#         =literal     exact characters only (case-insensitive), no fuzzy matching
+#         *suffix      any word that ends with it (dog[shit])
+#         *infix*      any word that contains it (abso[fuck]inglutely). Check the scan report after adding one.
+#         =literal     exact characters only (case-insensitive), no fuzzy matching: =a$$  =f4g
 #
 # Accents are optional when matching. The letter ñ is never treated as n.
-# Left out on purpose because they are food or everyday words: pollo, huevos, concha,
-# pinche, cono, jerk, bloody, prick, cum, moro, panchito, mamón, retrasado, hell.
+# Words of three letters or fewer match letters only (no leetspeak), so "455" is never "ass".
+#
+# Left out of the default set on purpose, because they are food or everyday words somewhere:
+# pollo, huevos, concha, cono, pico, cajeta, bimbo, tart, jerk, bloody, prick, cum, moro,
+# panchito, retrasado, perra, zorra, hell, kike (the Spanish nickname Kike), coger, polaco.
+# There is no *shit suffix because of names such as Harshit, Dikshit and Rakshit.
+# Many of them are still caught inside an unambiguous phrase: see phrases.txt.
 
 # ---- English --------------------------------------------------------------
 VERB    m en sp : fuck fucks fucked fuk fck fuq phuck feck fucc piss
+VERB    m en -  : fuks fuked fcks fcked fkd fuc fux fuxk fcuk fcuked fawk phuk phuq fecks fecked effed shagged shagging
 INTENS  m en -  : fucking fuckin fucken fcking fckin fking fkin fkn fukin fuking effing goddamn goddamned goddam motherfucking
+INTENS  m en -  : fukn fuxking fcuking fooking fookin phucking fecking feckin fokken fokkin fokking farken farkin farking fuqing effin sodding
 SHIT    m en sp : shit shits shite shitty shittier shittiest shyt crap crappy crapped bullshit horseshit shitshow shitload fuckup fuckups clusterfuck fuckery
+SHIT    m en -  : batshit dogshit chickenshit apeshit dumbshit dumbshits holyshit jackshit pigshit birdshit ratshit cowshit catshit deadshit deadshits gobshite gobshites
+SHIT    m en -  : shat shyte sht sheeit crappier crappiest crapping crapper crapload crapton craphole crapfest craptastic bullcrap shart sharted cachu kak wank wanks wanked wanking wanky
 INSULT  a en -  : asshole assholes arsehole arseholes bitch bitches bastard bastards dickhead dickheads douchebag douchebags motherfucker motherfuckers mofo cocksucker cocksuckers wanker wankers twat twats cunt cunts whore whores slut sluts slutty skank skanks shithead shitheads dipshit dipshits jackass jackasses dumbass dumbasses smartass fatass asshat asswipe fucker fuckers fuckface fuckwit fuckwits fuckhead fucktard bellend knobhead pillock sonofabitch stfu gtfo biatch bytch
-BODYM   m en -  : ass arse asses arses arsed =a$$ =@$$
+INSULT  a en -  : asshats asswipes assclown assclowns asshead assface asslicker asskisser ahole aholes azzhole asswhole arsewipe arselicker biatches biotch beotch beyotch bytches btch bstrd bstard basterd
+INSULT  a en -  : dickwad dickwads dickweed dickweeds dickface dickbag dickbags dickhole dikhead dickless cockhead cockheads cockface cockblocker cockwomble cockwombles cocksmoker cocktease knobheads knobend nobhead nobheads bellends
+INSULT  a en -  : tosser tossers tosspot tosspots wankstain pillocks kunt kunts cnut cnuts slutbag slutface skanky hoebag thot thots slapper slappers mofos mf mfs mfer mfers jerkoff jerkoffs jackoff jagoff jagoffs
+INSULT  a en -  : scrote scrotes bawbag bawbags wazzock wazzocks poephol poephols gowl fecker feckers fucktards libtard libtards ashawo ashewo olosho smartasses fatasses lardass peckerhead
+INSULT  a en -  : bhenchod behenchod benchod bhosdike bhosadike bhosdiwale madarchod maderchod chutiya chutiye chutia chootiya gaandu gandu haramzada haramzadi bsdk
+INSULT  a en -  : =a-hole =d1ck =d!ck =c0ck
+BODYM   m en -  : ass arse asses arses arsed assed halfassed halfarsed azz azzes butthole buttholes =a$$ =@$$ =@ss =a** =a$s =as$
 BODYA   a en -  : dick dicks dickish cock cocks pussy pussies tits titties jizz blowjob blowjobs
+BODYA   a en -  : cums cumming cumshot cumshots cumslut cumsluts cumdumpster cumbucket cumstain cumguzzler jizzed jizzing jism handjob handjobs rimjob rimjobs clit clits titty tittie pussys pussie minge dickpic dickpics
 EXCL    m en -  : damn damned dammit damnit pissed pissing pisses bollocks bugger turd turds wtf omfg lmfao ffs fml
+EXCL    m en -  : goddammit goddamnit goddamit pissy pisser pisshead pissheads pisspoor pisstake pissup pissoff pissant bollock bollocking bollocked bollox bollix bollixed buggers buggered buggering buggery bugga buggerall wtaf gtfoh idgaf dgaf idfk idfc dafuq dafuck jfc voetsek
 POS     m en -  : badass kickass
 SLUR    a en sp : nigger niggers nigga niggas
-SLUR    a en -  : faggot faggots kike kikes chink chinks wetback wetbacks tranny trannies retard retards retarded gook gooks paki pakis beaner beaners towelhead towelheads raghead ragheads spics
-STEM    a en -  : fuck* motherfuck* bitch* cunt* asshol* arsehol* cocksuck* dickhead* shithead*
-STEM    m en -  : bullshit*
+SLUR    a en -  : faggot faggots kikes chink chinks wetback wetbacks tranny trannies retard retards retarded gook gooks paki pakis beaner beaners towelhead towelheads raghead ragheads spics
+SLUR    a en -  : niggaz niggah nigguh sandnigger sandniggers kyke kykes spic spick spicks chinky wog wogs darkie darkies jigaboo junglebunny porchmonkey boong boongs gyppo gyppos pikey pikeys kaffir kaffirs kaffer moffie moffies
+SLUR    a en -  : poofter poofters poofta fag fags faggy faggit faggits fagot fagots fgt fgts dyke dykes homo homos lesbo lesbos troon troons shemale shemales trannie mongoloid mongoloids fudgepacker carpetmuncher rugmuncher battyboy battyman bumboy
+SLUR    a en -  : =f4g =f@g =fa9
+STEM    a en -  : fuck* *fuck* motherfuck* bitch* *bitch *bitches cunt* *cunt *cunts asshol* arsehol* cocksuck* dickhead* shithead* twat* nigger* nigga* faggot* whore* *whore *whores bastard*
+STEM    m en -  : bullshit* shit*
+
+# strict set (ss04): ordinary words that are also insults or vulgar
+INSULT  a en x  : prick pricks slag slags poof poofs fanny fannies moll molls fud fuds hoe hoes douche douches douchey spaz spazz spastic spastics mong mongs yid yids coon coons jap japs squaw squaws kike
+BODYA   a en x  : cum tit boner boners dildo dildos milf milfs
+EXCL    m en x  : bloody hell sod shag shags
 
 # ---- Spanish --------------------------------------------------------------
 VERB    m es sp : joder jode jodes joden jodan jodas joda chinga chingas chingue chingues chingar chingan follar follo folla follan follando follen
-INTENS  m es -  : jodido jodida jodidos jodidas
+VERB    m es -  : jodo jodió jodieron jodiendo jodiste jodamos jodete jodanse jodeos follaba follaban follabas follamos follaron follé follada folladas follado follados foyar foyen foyando
+VERB    m es -  : culear culea culean culeo culeando culiar culié culiando garchar garcha garchan garchando
+INTENS  m es -  : jodido jodida jodidos jodidas pinche pinches pinshi pinshe
 PUTX    a es sp : puta puto putas putos
+PUTX    a es -  : putita putito putitas putitos putilla putillas putona putonas reputa reputo
 SHIT    m es sp : mierda mierdas mierdoso mierdosa caca putada putadas
-INSULT  a es -  : cabrón cabrona cabrones cabronas cabronazo gilipollas gilipuertas capullo capullos pendejo pendejos pendeja pendejas hijoputa hijaputa hijueputa hijodeputa hijosdeputa malparido malparida malparidos malnacido malnacida culero culeros culiao culiado qliao boludo boluda boludos pelotudo pelotuda pelotudos subnormal subnormales soplapollas lameculos tocapelotas tocacojones comemierda comemierdas conchetumadre conchatumadre huevón weón putero putón jódete jódanse jodeos hdp hpta ctm
+SHIT    m es -  : merda merdas mrd wea weas huea hueas huevada huevadas webada webadas güevonada güevonadas huevonada huevonadas mamada mamadas boludez boludeces pelotudez pelotudeces pedo pedos
+INSULT  a es sp : cabrón cabrona cabrones cabronas gilipollas pendejo pendejos pendeja pendejas
+INSULT  a es -  : cabronazo gilipuertas capullo capullos hijoputa hijaputa hijueputa hijodeputa hijosdeputa malparido malparida malparidos malnacido malnacida culero culeros culiao culiado qliao boludo boluda boludos pelotudo pelotuda pelotudos subnormal subnormales soplapollas lameculos tocapelotas tocacojones comemierda comemierdas conchetumadre conchatumadre huevón weón putero putón hdp hpta ctm
+INSULT  a es -  : kabrón kbrón cavrón kabrona kabrones kbrones jilipollas gilipoyas jilipoyas gilipolla pndjo pndja hijoeputa hijeputa jueputa joputa joputas ijoputa hijoputas hijaputas hijosputa granputa hideputa
+INSULT  a es -  : zorrón zorrona guarra guarras furcia furcias ramera rameras calientapollas pajero pajera pajeros pajillero pajilleros pajillera pajuo
+INSULT  a es -  : mongolo mongolos mongólico mongólica mongólicos mogólico mogólica mogólicos cojudo cojuda cojudos cojudas cojudez cojudeces sorete soretes
+INSULT  a es -  : weona weones weonas hueón hueona huevona huevones huevonas güevón güevona güevones aweonao aweonado aweonada aweonaos ahuevonado ahuevonada ahuevao ahuevado wn wna ql qla culiá culiados culiada culiaos reculiao conchesumadre conchasumadre csm sacowea sacohuea maraco maracos
+INSULT  a es -  : gonorrea gonorreas pirobo piroba pirobos carechimba careverga caremonda caraculo carapolla carepicha careculo culera culicagado malparidas malnacidos malnacidas boludas pelotudas
+INSULT  a es -  : mamaverga mamavergas mamahuevo mamagüevo mamawebo mamabicho mamabixo mamapinga mmg mmgvo chupapollas chupaculos chupapijas chupavergas comepollas comepingas comevergas tontopolla tontopollas tontolaba tontolculo tocahuevos
+INSULT  a es -  : coñoetumadre coñodetumadre coñoesumadre chingatumadre chingasumadre chuchatumadre chuchetumadre hdspm hdlgp lpm lpqtp lcdtm lcdsm ptm
+INSULT  m es -  : mamona mamonas hinchapelotas hinchabolas rompebolas rompepelotas rompehuevos cerote cerotes
 BODYM   m es -  : culo culos coño coños coñazo cojones cojón hostia hostias ostia ostias hostión carajo
+BODYM   m es -  : kulo qlo culito culazo cohones cohone cojone kojones coxones cojonazos carajos orto picha pichas pisha chumino potorro hostiazo hostiazos
 BODYA   a es -  : polla pollas pollón verga vergas
+BODYA   a es -  : pinga pingas vrga vergota tetas tetazas tetorras pollazo pollaza güevo
 EXCL    m es -  : cago cagas caga cagan cagar cagarla cagada cagadas cagado cagados cagando cagón mecago mecagoen puñeta puñetas puñetero puñetera putear puteado puteando chingada chingado chingadera chingaderas
+EXCL    m es -  : cagué cagaste cagaron cagarse cagarme cagarte cagaba cagona cagones cagalera cagarro cagazo kago kagar kagada kagarla mecagüen mecagoentodo cagoen cagüen cagondios
+EXCL    m es -  : encabronado encabronada encabronados encabronar encabrona encabronan putamadre putamare putazo putazos putiza vergación vergazo vergazos vergueada verguiza vergo nmms alv vtalv chucha chuchas pijazo pijazos awebo ahuevo jodía jodienda
 POS     m es -  : cojonudo cojonuda cojonudos cojonudas acojonante chingón chingona
+POS     m es -  : vergón vergona chingonería
 SLUR    a es -  : maricón maricones maricona marica maricas sudaca sudacas negrata negratas travelo travelos
-STEM    a es -  : gilipoll* cabron* pendej* hijoput* hijaput* hijueput*
-STEM    m es -  : mierd* jodid* cojon*
+SLUR    a es -  : joto jotos trolo trolos bujarra bujarras bujarrón bollera bolleras marimacho marimachos machorra machorras muerdealmohadas veneco venecos veneca venecas cachuco cachucos catalufo catalufos sidoso sidosa sidosos
+STEM    a es -  : gilipoll* jilipoll* gilipoy* jilipoy* cabron* *cabron* pendej* *pendej* hijoput* hijaput* hijueput* *hijoput* *hijueput* maricon* *maricon*
+STEM    m es -  : mierd* *mierd* jodid* *jodid* cojon* *cojon* joder* chinga* chingo* chingue* cagar* cagad* cagand* mecag* follar* follab* follando*
+
+# strict set (ss04)
+INSULT  a es x  : zorra zorras mamón mamones ojete ojetes moro moros panchito panchitos perra perras forro forra forros cabro cabros rosquete rosquetes playo playos golfa golfas tortillera tortilleras guarro guarros retrasado retrasada retrasados retrasadas
+BODYM   m es x  : pija pijas pito pitos paja pajas concha conchas chocho chochos cipote cipotes panocha panochas teta mojón mojones pta callampa

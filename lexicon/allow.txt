@@ -1,12 +1,111 @@
 # Allowlist: phrases where a listed word must NOT be masked.
 # Put the word in [brackets]. Words outside the brackets are the required context.
+#   [word]   on its own line: that word is never masked (shitake)
 #   [=Word]  matches that exact capitalisation only
 #   @Upper   stands for "next word starts with a capital letter"
+#   a|b      either word
 
+# names and titles
 spotted [dick]
 moby [dick]
 [=Dick] @Upper
+[=Dick]'s
+[=Dick] said|says|was|and
+mr|uncle|tricky [dick]
+[=Dyke]
+van [dyke]
+[dyke] road
+[=Pussy] Riot
+king [cnut]
+[=Cnut] the
+[=Ostia] Antica
+lido di [ostia]
+[=Kike]
+
+# acronyms in capitals
+[=CSM]
+[=LPM]
+[=PTM]
+[=MMG]
+[=MF]
+[=QL]
+[=WN]
+[=MRD]
+
+# animals, tools, places, plants
 [cock]-a-
 [cock] a doodle
+[cock] crows|crowed|crowing
+[cock] and bull
+[cock] pheasant|sparrow|robin|bird|fight|fights|fighting
+old|loud [cock] who
 [pussy] willow
 [pussy] cat
+[pussy] foot|footing
+wild [ass]
+[bitch] whelped|had a litter
+labrador|brood|breeding|spaniel|collie|terrier [bitch]
+dog or [bitch]
+dogs and [bitches]
+[bastard] file|files|sword|title
+[chink|chinks] in
+[chink] of light
+[tranny] fluid|rebuild|swap|cooler|shop|slipping|problems|issues
+[tranny] is slipping
+manual|automatic|auto|speed [tranny]
+truck's|car's|jeep's [tranny]
+[spic|spick] and span
+[homo] sapiens|erectus|habilis|ludens|economicus|deus
+ecce [homo]
+[fag] break|end|ends|packet|ash|butt|butts
+quick|cheeky [fag]
+for a [fag]
+had a [fag]
+packet|pack of [fags]
+[sob] story|stories
+[slag] heap|heaps
+caber|coin|salad|pizza [tosser]
+[mishit]
+[mishits]
+[chingaza]
+[verga] del mástil|palo
+[verga] mayor
+[shittu]
+[shitzu]
+[shita]
+[shitai]
+[shitou]
+[shittim]
+[chingachgook]
+[chingana|chinganas]
+[chingola]
+[chingolo|chingolos]
+[niggard]
+[niggardly]
+[cum] laude
+
+# food
+[shitake]
+[shitakes]
+[shito]
+[kaffir] lime|limes|leaf|leaves
+[faggots] and peas|gravy|mash|chips
+[faggots] in gravy
+[faggot] of sticks|wood
+[puto] bumbong|maya|pao|flan
+[puto] y|and|at bibingka|kutsinta|dinuguan
+dulce|dulces|mermelada|jugo de [mamón]
+[mamón] en almíbar
+[pinche|pinches] de cocina
+trabajo|trabajar|trabaja|trabajé|trabajando|puesto|empleo de [pinche]
+busca|buscan|necesita|necesitan [pinche|pinches]
+
+# health
+[gonorrea] y|o sífilis|clamidia|otras
+sífilis|clamidia|vih y|o [gonorrea]
+previene|prevenir|tratar|contagiar|contraer|tener la [gonorrea]
+contra la [gonorrea]
+
+# religion
+[hostia|hostias] consagrada|consagradas|sagrada
+sagrada [hostia]

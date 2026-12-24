@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Train the tier model (mild vs strong) and enumerate it into a rule table.
 
-Input   data/train.txt        sentences with {m:..} / {a:..} spans
+Input   data/train.txt, data/blind_dev.txt   sentences with {m:..} / {a:..} spans
 Output  build/tier_table.json per family: default tier + ordered context rules
 
 The model is a logistic regression over three discrete features of a swear word:
@@ -18,8 +18,10 @@ from collections import Counter, defaultdict
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import (BUILD, DATA, FIXED_FAMILIES, NEXT_VALUES, PREV_VALUES, Reference,
-                    neighbours, read_marked)
+from common import BUILD, DATA, FIXED_FAMILIES, NEXT_VALUES, PREV_VALUES, neighbours, read_marked
+from rules import Reference
+
+TRAIN_FILES = ["train.txt", "blind_dev.txt"]     # never the holdout
 
 L2 = 0.01
 L2_TRIPLE = 0.02
@@ -32,6 +34,8 @@ def load(ref, path):
     for _sec, text, spans in read_marked(path):
         tagged = {(s, e) for s, e, _ in spans}
         for start, end, tier in spans:
+            if tier == "b":
+                continue
             entry = ref.lookup(text[start:end])
             if entry is None:
                 skipped.append(text[start:end])
@@ -81,9 +85,15 @@ def fit(X, y, lam):
 
 def main():
     ref = Reference()
-    rows, skipped = load(ref, os.path.join(DATA, "train.txt"))
+    rows, skipped = [], []
+    for name in TRAIN_FILES:
+        path = os.path.join(DATA, name)
+        if os.path.exists(path):
+            r, sk = load(ref, path)
+            rows += r
+            skipped += sk
     if skipped:
-        print("WARNING: labelled spans not in the lexicon:", skipped)
+        print(f"{len(skipped)} labelled spans are not in the lexicon (no tier to learn from them)")
     fams = sorted({r[0] for r in rows})
     X = np.array([featurise(fams, f, p, n) for f, p, n, _t, _ in rows])
     y = np.array([1.0 if t == "a" else 0.0 for *_x, t, _ in rows])

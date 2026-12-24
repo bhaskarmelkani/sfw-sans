@@ -1,12 +1,22 @@
 {
  "about": "Tier model enumerated into rules. Rules are tried in order; first match wins.",
  "weights": 558,
- "train_examples": 185,
- "train_accuracy": 0.9946,
+ "train_examples": 374,
+ "train_accuracy": 0.9037,
  "families": {
   "BODYM": {
    "default": "m",
    "rules": [
+    [
+     "OTHER",
+     "P2",
+     "a"
+    ],
+    [
+     "OTHER",
+     "PERSON",
+     "a"
+    ],
     [
      "P2",
      "P2",
@@ -38,11 +48,6 @@
    "default": "m",
    "rules": [
     [
-     "OTHER",
-     "PERSON",
-     "a"
-    ],
-    [
      "P2",
      "OFF",
      "a"
@@ -53,14 +58,9 @@
      "a"
     ],
     [
+     "ART",
      "P2",
-     "MADRE",
-     "a"
-    ],
-    [
-     "POSS",
-     "PERSON",
-     "a"
+     "m"
     ],
     [
      "OF",
@@ -71,6 +71,16 @@
      "OF",
      "PERSON",
      "a"
+    ],
+    [
+     "COP",
+     "P2",
+     "m"
+    ],
+    [
+     "INT",
+     "P2",
+     "m"
     ],
     [
      null,
@@ -88,9 +98,9 @@
      "m"
     ],
     [
-     "P2",
+     "OTHER",
      "OFF",
-     "a"
+     "m"
     ],
     [
      "P2",
@@ -98,8 +108,23 @@
      "a"
     ],
     [
-     "OF",
+     "POSS",
      "OFF",
+     "m"
+    ],
+    [
+     "ART",
+     "P2",
+     "m"
+    ],
+    [
+     "ART",
+     "OFF",
+     "m"
+    ],
+    [
+     "OF",
+     "MADRE",
      "a"
     ],
     [
@@ -108,13 +133,28 @@
      "m"
     ],
     [
+     "COP",
+     "OFF",
+     "m"
+    ],
+    [
      "INT",
      "P2",
      "m"
     ],
     [
+     "INT",
+     "OFF",
+     "m"
+    ],
+    [
      null,
      "P2",
+     "a"
+    ],
+    [
+     null,
+     "OFF",
      "a"
     ],
     [
@@ -134,27 +174,72 @@
     ],
     [
      "P2",
-     "NEG",
+     "MADRE",
      "a"
     ],
     [
+     "POSS",
      "P2",
-     "MADRE",
+     "a"
+    ],
+    [
+     "POSS",
+     "OFF",
+     "a"
+    ],
+    [
+     "POSS",
+     "PERSON",
      "a"
     ],
     [
      "ART",
-     "MADRE",
+     "P2",
+     "a"
+    ],
+    [
+     "ART",
+     "PERSON",
      "a"
     ],
     [
      "COP",
-     "OFF",
+     "P2",
+     "a"
+    ],
+    [
+     "COP",
+     "PERSON",
+     "a"
+    ],
+    [
+     "INT",
+     "P2",
+     "a"
+    ],
+    [
+     "INT",
+     "PERSON",
+     "a"
+    ],
+    [
+     "POSS",
+     null,
+     "m"
+    ],
+    [
+     "ART",
+     null,
+     "m"
+    ],
+    [
+     "COP",
+     null,
      "m"
     ],
     [
      "INT",
-     "OFF",
+     null,
      "m"
     ],
     [
@@ -203,21 +288,6 @@
      "a"
     ],
     [
-     "P2",
-     "MADRE",
-     "a"
-    ],
-    [
-     "POSS",
-     "P2",
-     "a"
-    ],
-    [
-     "POSS",
-     "PERSON",
-     "a"
-    ],
-    [
      "OF",
      "OTHER",
      "m"
@@ -242,11 +312,6 @@
   "VERB": {
    "default": "m",
    "rules": [
-    [
-     "OF",
-     "POS",
-     "a"
-    ],
     [
      "OF",
      "MADRE",

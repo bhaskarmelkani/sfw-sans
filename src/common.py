@@ -1,8 +1,13 @@
-"""Shared parsing and text normalisation for Sans Tacos."""
+"""Shared constants, parsing and text normalisation for SFW Sans."""
+import itertools
 import os
 import re
 import unicodedata
 from collections import namedtuple
+
+FAMILY_NAME = "SFW Sans"      # the one place the font's name lives
+FILE_STEM = "SFWSans"         # build/SFWSans-Regular.ttf, .woff2
+VERSION = "0.2"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEX = os.path.join(ROOT, "lexicon")
@@ -13,15 +18,57 @@ FIXED_FAMILIES = {"STEM", "SLUR", "POS", "INSULT", "BODYA"}   # always their lex
 PREV_VALUES = ["NONE", "OTHER", "P2", "POSS", "ART", "OF", "COP", "INT"]
 NEXT_VALUES = ["NONE", "OTHER", "P2", "OFF", "POS", "NEG", "THING", "PERSON", "MADRE"]
 
-# characters people swap in for letters (used by the Python reference and the font classes)
-LEET_SYM = {"a": "@", "s": "$", "i": "!", "t": "+"}
-LEET_DIG = {"a": "4", "e": "3", "i": "1", "l": "1", "o": "0", "s": "5", "t": "7", "b": "8", "g": "9", "z": "2"}
-LEET_MID = {"u": "v"}                            # only inside a word: fvck
-WILDCARDS = "*#_-"                               # only inside a word: f*ck, sh-t
-FIRST_SYM = {"a": "@", "s": "$"}                 # allowed as the first character: $hit, @sshole
-SEPARATORS = " .-_"                              # for spaced-out spellings: f u c k, f.u.c.k
+LOWER = "abcdefghijklmnopqrstuvwxyz"
+LETTERS = LOWER + "ñ"
 
-Entry = namedtuple("Entry", "form norm family tier lang kind spaced")
+# characters people swap in for letters (used by the Python reference and the font classes)
+LEET_SYM = {"a": "@", "s": "$", "i": "!¡|", "t": "+", "c": "¢", "e": "€", "l": "|", "y": "¥", "x": "×"}
+LEET_DIG = {"a": "4", "e": "3", "i": "1", "l": "1", "o": "0", "s": "5", "t": "7", "b": "8", "g": "9", "z": "2"}
+LEET_MID = {"u": "v"}                            # another letter, only inside a word: fvck
+WILDCARDS = "*#_-"                               # only inside a word: f*ck, sh-t
+FIRST_SYM = {"a": "@", "s": "$"}                 # symbols allowed as the first character: $hit, @sshole
+SEPARATORS = " .-_"                              # for spaced-out spellings: f u c k, f.u.c.k
+# letters that do not decompose to a-z but are drawn like one
+LOOKALIKE = {"ø": "o", "đ": "d", "ł": "l", "ı": "i", "ȷ": "j", "ƒ": "f", "µ": "u"}
+
+
+
+def _aliases():
+    """Styled copies of a-z, A-Z and 0-9 that Unicode has for other purposes and that people use
+    to dodge filters: fullwidth (ｆｕｃｋ), mathematical (𝐟𝐮𝐜𝐤, 𝓯𝓾𝓬𝓴, 𝕗𝕦𝕔𝕜), circled (ⓕⓤⓒⓚ) and
+    small capitals (ꜰᴜᴄᴋ). The font draws each with the plain letter, so the rules see the word.
+    Look-alikes from other scripts (Cyrillic с, Greek ο) are not here on purpose: browsers shape
+    each script as a separate run, so a rule could never see the whole word."""
+    out = {}
+    ranges = [(0xFF10, 0xFF5B), (0x1D400, 0x1D800), (0x24B6, 0x24EA), (0x1F130, 0x1F14A)]
+    for lo, hi in ranges:
+        for cp in range(lo, hi):
+            k = unicodedata.normalize("NFKD", chr(cp))
+            if len(k) == 1 and k.isascii() and k.isalnum():
+                out[chr(cp)] = k
+    for small, plain in zip("ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘʀꜱᴛᴜᴠᴡʏᴢ", "abcdefghijklmnoprstuvwyz"):
+        out[small] = plain
+    return out
+
+
+ALIASES = _aliases()
+
+Entry = namedtuple("Entry", "form norm family tier lang kind spaced strict")
+Phrase = namedtuple("Phrase", "left target right tier lang strict exact line")
+
+
+def letter_of(ch):
+    """The letter a-z or ñ that a character stands for (case and accents removed), or None."""
+    if ch in ALIASES:
+        ch = ALIASES[ch]
+    low = ch.lower()
+    if low == "ñ":
+        return "ñ"
+    if low in LOOKALIKE:
+        return LOOKALIKE[low]
+    d = unicodedata.normalize("NFD", low)
+    base = "".join(c for c in d if not unicodedata.combining(c))
+    return base if len(base) == 1 and base in LOWER and ch.isalpha() else None
 
 
 def strip_accents(s):
@@ -55,27 +102,39 @@ def collapse(s, keep=1):
 def _lines(path):
     with open(path, encoding="utf-8") as fh:
         for raw in fh:
-            line = raw.split("#")[0].strip() if not raw.lstrip().startswith("#") else ""
+            line = raw.split(" #")[0].strip() if not raw.lstrip().startswith("#") else ""
             if line:
                 yield line
 
 
 def parse_lexicon(path=None):
+    """lexicon/profanity.txt -> [Entry]. See the header of that file for the syntax."""
     entries = []
-    with open(path or os.path.join(LEX, "profanity.txt"), encoding="utf-8") as fh:
-        for raw in fh:
-            if raw.lstrip().startswith("#") or ":" not in raw:
-                continue
-            head, forms = raw.split(":", 1)
+    for line in _lines(path or os.path.join(LEX, "profanity.txt")):
+        if ":" not in line:
+            raise SystemExit(f"lexicon line without ':': {line}")
+        head, forms = line.split(":", 1)
+        try:
             family, tier, lang, flags = head.split()
-            for form in forms.split():
-                kind, word = "word", form
-                if form.endswith("*"):
-                    kind, word = "stem", form[:-1]
-                elif form.startswith("="):
-                    kind, word = "literal", form[1:]
-                norm = word.lower() if kind == "literal" else strip_accents(word)
-                entries.append(Entry(form, norm, family, tier, lang, kind, flags == "sp"))
+        except ValueError:
+            raise SystemExit(f"lexicon line needs FAMILY TIER LANG FLAGS before ':': {line}")
+        flagset = set() if flags == "-" else set(flags.split(","))
+        if tier not in ("m", "a") or flagset - {"sp", "x"}:
+            raise SystemExit(f"bad tier or flags in lexicon line: {line}")
+        for form in forms.split():
+            kind, word = "word", form
+            if form.startswith("="):
+                kind, word = "literal", form[1:]
+            elif form.startswith("*") and form.endswith("*") and len(form) > 2:
+                kind, word = "infix", form[1:-1]
+            elif form.startswith("*"):
+                kind, word = "suffix", form[1:]
+            elif form.endswith("*"):
+                kind, word = "stem", form[:-1]
+            norm = word.lower() if kind == "literal" else strip_accents(word)
+            if kind != "literal" and not all(c in LETTERS for c in norm):
+                raise SystemExit(f"lexicon form with a character that is not a letter: {form} (use =literal)")
+            entries.append(Entry(form, norm, family, tier, lang, kind, "sp" in flagset, "x" in flagset))
     seen = {}
     for e in entries:
         key = (e.norm, e.kind)
@@ -100,68 +159,64 @@ def parse_context(path=None):
     return classes, word2class
 
 
+def _expand(text):
+    """'hijo|hija de [perra|zorra]' -> every combination, one string each."""
+    parts = re.split(r"(\[[^\]]*\]|\s+)", text)
+    choices = []
+    for part in parts:
+        if not part:
+            continue
+        if part.startswith("["):
+            choices.append(["[" + alt + "]" for alt in part[1:-1].split("|")])
+        elif part.isspace():
+            choices.append([" "])
+        else:
+            choices.append(part.split("|"))
+    return ["".join(combo) for combo in itertools.product(*choices)]
+
+
+def _split_phrase(text, tier, lang, strict):
+    out = []
+    for variant in _expand(text):
+        if variant.count("[") != 1 or variant.count("]") != 1:
+            raise SystemExit(f"phrase needs exactly one [target]: {text}")
+        left, rest = variant.split("[", 1)
+        target, right = rest.split("]", 1)
+        exact = target.startswith("=")
+        out.append(Phrase(left, target.lstrip("="), right, tier, lang, strict, exact, text))
+    return out
+
+
 def parse_allow(path=None):
-    return list(_lines(path or os.path.join(LEX, "allow.txt")))
+    """lexicon/allow.txt -> [Phrase] with tier None: text that must never be masked."""
+    out = []
+    for line in _lines(path or os.path.join(LEX, "allow.txt")):
+        out += _split_phrase(line, None, None, False)
+    return out
 
 
-# ---------- Python reference: which lexicon entry does a token belong to? ----------
-class Reference:
-    def __init__(self):
-        self.entries = parse_lexicon()
-        self.classes, self.word2class = parse_context()
-        self.words = {e.norm: e for e in self.entries if e.kind == "word"}
-        self.literals = {e.norm: e for e in self.entries if e.kind == "literal"}
-        self.stems = sorted((e for e in self.entries if e.kind == "stem"), key=lambda e: -len(e.norm))
-        self.collapsed = {}
-        for e in self.entries:
-            if e.kind == "word" and all(n == 1 for _, n in rle(e.norm)):
-                self.collapsed[e.norm] = e
-
-    @staticmethod
-    def deleet(tok):
-        rev = {}
-        for table in (LEET_SYM, LEET_DIG, LEET_MID):
-            for letter, ch in table.items():
-                rev.setdefault(ch, letter)
-        return "".join(rev.get(c, c) for c in tok)
-
-    def lookup(self, token):
-        """Return the lexicon Entry for a token, or None. Mirrors the font loosely."""
-        t = strip_accents(token)
-        if t in self.literals:
-            return self.literals[t]
-        for cand in (t, re.sub(r"[ .\-_]", "", t)):
-            c2 = collapse(cand, 2)
-            if c2 in self.words:
-                return self.words[c2]
-            c1 = collapse(cand, 1)
-            if c1 in self.collapsed:
-                return self.collapsed[c1]
-            d = self.deleet(cand)
-            for v in (collapse(d, 2), collapse(d, 1)):
-                if v in self.words and (v == collapse(d, 2) or v in self.collapsed):
-                    return self.words[v]
-        for e in self.stems:
-            if collapse(t, 2).startswith(e.norm) or collapse(self.deleet(t), 2).startswith(e.norm):
-                return e
-        return None
-
-    def ctx_class(self, chunk, side):
-        """Class of a neighbour word. side is 'prev' or 'next'."""
-        if not chunk:
-            return "NONE"
-        w = collapse(strip_accents(chunk), 2)
-        name = self.word2class.get(w)
-        if name and self.classes[name][0] in (side, "both"):
-            return name
-        return "OTHER"
+def parse_phrases(path=None):
+    """lexicon/phrases.txt -> [Phrase]: a word that is masked only inside a set phrase."""
+    path = path or os.path.join(LEX, "phrases.txt")
+    out = []
+    if not os.path.exists(path):
+        return out
+    for line in _lines(path):
+        head, text = line.split(":", 1)
+        tier, lang, flags = head.split()
+        if tier not in ("m", "a"):
+            raise SystemExit(f"bad tier in phrase line: {line}")
+        out += _split_phrase(text.strip(), tier, lang, "x" in flags.split(","))
+    return out
 
 
-MARK = re.compile(r"\{([ma]):([^}]*)\}")
+# ---------- labelled text ----------
+MARK = re.compile(r"\{([mab]):([^}]*)\}")
 
 
 def parse_marked(line):
-    """'you {a:fucking} idiot' -> ('you fucking idiot', [(4, 11, 'a')])"""
+    """'you {a:fucking} idiot' -> ('you fucking idiot', [(4, 11, 'a')])
+    Levels: m mild, a strong, b borderline (a policy call: neither a miss nor a false alarm)."""
     text, spans, pos = "", [], 0
     for m in MARK.finditer(line):
         text += line[pos:m.start()]

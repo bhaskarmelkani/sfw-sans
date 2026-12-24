@@ -1,0 +1,702 @@
+# Blind holdout set: the other half of the blind corpus. Do not tune the lexicon or the
+# rules on these sentences, and do not read the misses to add words. It exists so that the
+# reported numbers mean something. Same markup as blind_dev.txt.
+
+[es-ES-profane]
+Sois unos {a:gilipollas} los de atención al cliente: una semana sin línea y me colgáis el teléfono. Que os {a:jodan}, me cambio de compañía.
+Tengo el móvil {m:jodido} desde la última actualización: ni notificaciones ni modo oscuro, y la batería se ha ido a la {m:mierda}. Hay que {m:joderse}.
+Manda {m:huevos} que haya que tragarse dos anuncios para consultar el saldo. Antes era gratis y sin tanta {m:gilipollez}.
+{m:Joder}, tres cuartos de hora esperando el pedido y llega todo frío. No vuelvo a pedir aquí.
+Pedí sin gluten y me mandáis pan normal. Sois {b:tontos} o qué os pasa? Menos mal que lo vi a tiempo.
+Un diez al chaval del reparto, se ha portado de {m:puta} madre con mi abuela y le subió la compra hasta el cuarto.
+Me {m:cago} en la {m:puta}, otra vez me cobran el envío teniendo la suscripción. Y en el chat de ayuda, ni {m:puto} caso.
+hamburguesa {m:cojonuda}, patatas una {m:mierda}. la proxima vez pido solo la burger
+El camarero, un {b:imbécil} que nos miraba por encima del hombro. La comida normalita y cara para lo que es.
+{b:Caray} con la cuenta, sesenta euros por dos tapas y dos vinos. Ni que fuera caviar.
+Qué {m:cabrón}, cómo cocina el tío. No he probado un cachopo igual en mi vida.
+El pulpo estaba que te {m:cagas} de bueno y la tarta de Santiago era casera. Volveremos seguro.
+Ni de {b:coña} pago yo doce euros por un gin-tonic en vaso de plástico. Y el baño estaba {b:guarrísimo}.
+Pedí la hoja de reclamaciones y el dueño me echó del local a gritos. Un {a:h.d.p} con todas las letras.
+La dependienta, una {a:malfollada}, me hizo volver tres veces por un tique. No piso más esa tienda.
+Al portero de la discoteca no hay quien lo aguante, no nos dejó pasar por llevar zapatillas el muy {a:gilipollas}. Que le den por {a:culo} a él y a su lista.
+El garito ese parece un {m:puticlub} de carretera, luces rojas y reguetón a todo volumen.
+Aquí solo comentan cuatro {b:fachas} amargados, así va el país.
+Ya vino el listo de turno a {m:joder} la marrana en los comentarios. Deja de decir {m:gilipolleces} y lee la noticia entera.
+Hay que ser {b:tonto} del {a:culo} para aparcar delante del vado de una ambulancia.
+Me {m:descojono} con este tío, qué {m:joputa}, cada vídeo es mejor que el anterior jajaja
+Qué {m:coñazo} de anuncios, uno cada treinta segundos. Así no hay quien vea un vídeo entero.
+Menudo {a:soplapollas} el tertuliano, opina de todo y no sabe de nada.
+La presentadora es un {a:putón} verbenero, se nota a la legua a qué ha venido.
+A ver si te peinas, {a:bollera}, que pareces un tío.
+vaya {m:putada} lo del curro, tía, lo siento un montón. esta noche te invito a unas cañas
+A tomar por {m:culo} la dieta, hoy me pido el chuletón y el postre.
+Estoy {m:acojonado} con el examen del lunes, no me entra nada en la cabeza y encima he dormido una {m:mierda}.
+Nos tienen {m:puteados} en la empresa: horas extra sin pagar y encima con malas caras. Y al {a:lameculos} de turno le dan el puesto.
+{a:Jódete}, por listo. Eso te pasa por reírte de los demás, y que te {a:folle} un pez.
+{m:jdr} q sueño, quien me manda acostarme a las 3
+q {a:hdp} el casero, me quiere subir 200 pavos el alquiler
+Qué callado te lo tenías, {m:mamón}! Enhorabuena por la plaza, esta noche pagas tú.
+pues {m:atpc} el plan, yo me quedo en casa viendo una peli
+Ayer acabamos todos {b:pedo} en la verbena, hoy no hay quien levante cabeza. Qué {m:puta} resaca.
+La {a:hijaputa} de la vecina me ha rayado el coche, la han grabado las cámaras. Me {m:cago} en todo.
+Salimos {m:cagando} {b:leches} del cine porque cerraba el parking a las doce.
+{m:Hostia} {m:puta}, que me ha tocado el reintegro!
+Como vuelvas a tocarme la moto te meto dos {a:hostias} que no te reconoce ni tu madre.
+{m:MIERDAAAA} que me he dejado las entradas en casa, doy la vuelta, esperadme en la puerta
+ÁRBITRO HIJO DE {a:PUTA}, ESO ES PENALTI AQUÍ Y EN PEKÍN
+{m:ostiaaa} qué golazo, por toda la escuadra! no me lo creo todavia
+Vete a tomar por {a:culo}, {b:payaso}, que no has visto un partido entero en tu vida.
+Me suda la {m:polla} lo que diga el entrenador en rueda de prensa, este equipo no juega a nada.
+Vaya panda de {a:maricones} los del otro equipo, se tiran al suelo a la mínima y el árbitro lo compra todo.
+Con dos {m:cojones}, así se defiende un título. Orgulloso de este equipo.
+El VAR es una {m:mierda} y el que lo maneja, un {b:inútil}. Nos han robado el partido en la cara, árbitro {a:cabrón}.
+Menudo {m:hostión} le han dado al lateral y ni amarilla. A ver si se calla ya el {a:caraculo} del comentarista.
+Otra vez el mismo árbitro {a:putakume} que nos pitó el año pasado. Aupa Athletic igualmente.
+{m:J0der} con el lag, así es imposible jugar una ranked. Qué {m:cojones} pasa con los servidores?
+Sal de la base, {a:cagón}, que llevas toda la partida escondido.
+{m:Collons}, quin fred que fa avui! Hoy no salgo de casa ni aunque me paguen.
+Ets un {a:malparit}, tío, me has dejado tirado en la estación a las dos de la mañana.
+Manda {m:carallo}, otra vez sin luz en toda la aldea y la compañía sin dar señales de vida.
+Ese tío es un fillo de {a:puta}, me vendió el coche con el motor reventado y ahora no contesta.
+{b:Kabenzotz}, se me ha olvidado comprar el pan y ya ha cerrado todo.
+Acho, {b:pijo}, qué calor hace hoy en Murcia, no se puede ni salir a la calle.
+{b:Cagonmimantu}, otra vez lloviendo en Xixón y yo con la ropa tendida.
+No seas {a:gitano} y paga lo que debes, que llevas dos meses con excusas.
+
+[es-ES-clean]
+Pedimos rabo de toro y unas almejas a la marinera, todo espectacular. El camarero, muy atento.
+En la pollería del mercado tienen los mejores pollos asados del barrio, y a buen precio.
+Después de la cena pedimos un coñac y la cuenta, todo correcto.
+Los huevos rotos con jamón, de diez. Y el café con leche, bien cargado, como me gusta.
+Compré un cepillo de cerdas naturales y va genial para el pelo rizado.
+Vimos una zorra con sus crías cruzando la pista forestal al amanecer.
+Hicimos una excursión a Ostia Antica desde Roma, muy recomendable si vais con niños.
+vivo en tetuan y la linea 1 del metro cada dia va peor
+El tren a Hellín salió retrasado veinte minutos, pero el revisor fue muy amable.
+Paramos en Guarromán a comprar hojaldres, como siempre que bajamos a Andalucía.
+Maricarmen, la de la mercería, te guarda los botones si la avisas con tiempo.
+Kike nos ha reservado la pista de pádel para el jueves a las ocho.
+Los análisis salieron bien, solo un valor anormal en el colesterol. Repetimos la analítica en tres meses.
+Izaron la vela en la verga mayor del velero, una maniobra preciosa de ver.
+Pon el título en negrita y centra la tabla, por favor.
+Los números subnormales en coma flotante ralentizan el cálculo, mejor activar el modo flush to zero.
+San José es el padre putativo de Jesús, lo aprendimos en catequesis.
+Las fiestas de Moros y Cristianos de Alcoy son impresionantes, hay que verlas una vez en la vida.
+cojo el autobus de las siete y cuarto y llego de sobra a la oficina
+Gracias a la Diputación de Badajoz por arreglar por fin la carretera del pueblo.
+Para el cumpleaños de mi madre reservamos mesa para doce y nos trataron de maravilla.
+Los capullos del rosal ya están a punto de abrirse, este año se ha adelantado la primavera.
+Me he comprado un vestido negro para la cena de Nochevieja y me queda perfecto.
+Cervantes, el manco de Lepanto, perdió el uso de la mano izquierda en la batalla.
+Quedamos el miércoles a las seis en la puerta del cine.
+Toca el fagot en la banda municipal desde los quince años.
+El pinche de cocina se cortó un dedo y aun así sacaron todos los platos a tiempo.
+Mi abuelo todavía lo calcula todo en pesetas, dice que un café son 250 ptas.
+Menú del día muy completo por trece euros, con postre casero y café.
+alguien sabe si la farmacia de la plaza abre los domingos?
+El vídeo está muy bien explicado, por fin he entendido las integrales.
+
+[es-MX-profane]
+Pedí a las 8 y llegó a las 10, la pizza fría y el repartidor todavía pidiendo propina. {m:Pinche} servicio de {m:mierda}, no vuelvo a pedir aquí.
+{b:wey} ya llegue, donde {m:chingados} estas?? llevo 20 min afuera
+eeeeeeeh {a:PUTOOOO}!! jajaja el portero ni la vio
+{a:p.u.t.o} el admin que me baneó sin razón, ni dije nada malo
+{a:Pinches} políticos, todos son la misma {a:mierda}, nomás llegan y se llenan los bolsillos.
+El gol del Olimpia estuvo {m:pijudo}, maje, lo vi tres veces en la repetición.
+el repartidor se comio mis papas el muy {a:cabron} y todavia marco el pedido como entregado
+A ver si como roncas duermes. Y si no, aquí me agarras el {a:chile} con las dos manos.
+Ese trailero es un hijo de la {a:chingada}, casi mata a la familia del Tsuru y todavía se dio a la fuga.
+feliz cumple {m:cabrón}!! te quiero un {m:chingo}, hoy las chelas van por mi cuenta 🍻
+No {m:mames}, my manager cut my hours again. {a:Pinche} {a:puto} thinks I don't got bills.
+Qué {m:chingón} lugar!! Las micheladas vienen bien servidas y el mesero es a toda {b:madre}.
+Y la policía bien gracias, comiendo tortas mientras asaltan la combi. Valen pura {a:verga}.
+Ese {a:cerote} me rayó el carro en el parqueo de Miraflores y se fue como si nada. Hijo de la gran {a:puta}.
+Me cerró el paso en la General Cañas y todavía me pitó, {a:carepicha}.
+Me robaron el celular en la parada de la 44. Bicho {a:culero}, hijo de {a:puta}, ojalá te agarre la policía.
+PESIMO, me mandaron el pozole sin carne y cuando reclamé me colgaron. Bola de {a:pendejos} {a:huevones}.
+pobre perrito :( ojala agarren al {a:hdp} q lo abandono en la carretera
+Tres meses de alquiler me debe el {a:jueputa} y anda estrenando moto.
+qué {m:m i e r d a} de final le pusieron a la serie, ocho temporadas para esto
+amiga no {m:mms}, vi a tu ex en el cine con la {a:perra} de contabilidad
+{m:Shit}, se me olvidaron las tortillas. Ahorita vengo, voy al Northgate.
+A la gran {m:puta}, qué caro está todo en la zona 10. Tres cervezas, doscientos quetzales.
+Los chilaquiles estaban de la {m:verga}, aguados y fríos. Y el café peor, sabe a agua de calcetín.
+Consejo: no renten en esa unidad. El casero es un {a:culero}, no devuelve depósitos y se mete a los deptos sin avisar.
+Se me quemaron las pupusas por estar viendo el teléfono, {b:púchica}.
+Le reclamé por la puerta rayada y me contestó {a:chuchatumadre} delante de mis hijos, qué falta de educación.
+Neta que el birria ramen está {m:cabrón}, se me antoja diario. Lo único gacho es que el estacionamiento es un {b:desmadre}.
+otra vez tembló y yo en el piso doce, {m:puuuuta} madre qué susto
+¡{b:Chocho}! Qué golazo del Real Estelí, de media cancha.
+me vale {m:verga} lo que diga tu mamá, yo sí voy a ir a la boda
+Otra marcha de {a:jotos} y {a:lenchas} cerrando Reforma, ya ni trabajar dejan estos {a:cabrones}.
+Qué de a {m:huevo} estuvo el concierto, muchá, la próxima vamos todos.
+La nueva de recepción tiene unas {a:chichotas} que no la dejan ni teclear, dijo el {a:pendejo} de mi jefe en plena junta.
+Ese mae toca la guitarra {m:pichudísimo}, debería grabar un disco.
+ay {m:pendeja}, te extraño mucho, cuándo vienes a Monterrey??
+Ya valió {b:madre} la carrera del Checo, lo chocaron en la primera curva. Me lleva la {m:chingada}.
+{a:Chingue} a su madre el América, hoy y siempre. Y el {a:lameculos} del comentarista también.
+{b:Chuleta}, olvidé la cartera en el taxi y ya iba por la Tumba Muerto.
+No {m:jodás}, me costó un {b:cachimbo} de reales arreglar la moto y a la semana se volvió a dañar.
+Vete a la {a:verga} Luis, no me vuelvas a escribir en tu vida.
+Los Cremas son unos {a:huecos}, ni en su estadio pudieron ganar. Arriba los Rojos, {a:pisados}!
+Mi ex me puso el cuerno con mi mejor amigo. Par de {a:ojetes}, ojalá se pudran.
+{m:ptm} se me cayo el celular al escusado, ya ni {m:pedo}
+Eso no es mujer, es una {a:pinche} {a:vestida}, a mí no me vengan con cuentos.
+Los Dodgers la {m:cagaron} in the ninth, {m:puta} madre, I had fifty bucks on that game.
+Le dijeron {a:cueco} por pintarse el pelo y se armó la pelea afuera del colegio.
+A {m:huevo} que regreso, la mejor barbacoa que he comido en Hidalgo y el consomé va gratis.
+Se armó la {m:putiza} afuera del estadio, había un {m:putero} de policías y ninguno hizo nada.
+Me la {a:pelas} con todo y tu rango diamante, 1v1 cuando quieras {a:puñal}.
+Me agarraron a {m:vergazos} saliendo de la disco en la zona viva, ni vi quiénes eran.
+Tu ex es una {a:bitch}, amiga, deja de contestarle. You deserve better y lo sabes.
+Maneja como {a:retrasado} el del Jetta blanco, se pasó tres altos seguidos. {a:Pinche} {a:mongol}.
+No seas {a:cochón}, tirate al río que no está tan hondo.
+Ay that test kicked my {m:ass}, estudié toda la noche y saqué una C. Qué {m:pinche} coraje.
+La {m:peda} de anoche estuvo {m:mamalona} pero hoy no aguanto la cruda.
+
+[es-MX-clean]
+Las conchas de vainilla de la panadería de la esquina salen calientitas a las siete, lleguen temprano porque vuelan.
+La entrega llegó diez minutos antes de lo prometido y el repartidor muy amable. Cinco estrellas.
+El diputado Vergara presentó la iniciativa ayer, pero la disputa por el presupuesto sigue atorada en comisiones.
+Hay que escoger bien los aguacates y recoger el pedido antes de las seis porque cierran temprano.
+Compramos cacahuates garapiñados y chocolate de cacao en el mercado de Oaxaca, todo baratísimo.
+Alguien sabe a qué hora abren la oficina de pasaportes en Xela los sábados?
+El cabrito al pastor de Monterrey no tiene comparación, lo sirven con tortillas de harina y salsa tatemada.
+Mi tía fue al Seguro por su mamografía anual. La detección temprana del cáncer de mama salva vidas.
+gracias por el aventon, ya llegue a la casa. nos vemos el lunes en la oficina
+Favor de no pisar el césped, lo acaban de sembrar los del jardín botánico.
+La chucha de mi vecina tuvo seis cachorros y los andan regalando en la colonia.
+Qué golazo de tiro libre, lo vi en vivo en el estadio y todavía se me pone la piel chinita.
+La tortillera de la esquina abre a las seis y las hace a mano, todavía con comal de leña.
+El padre repartió la hostia y después salió la procesión del Santísimo por todo el barrio.
+Solicito pinche de cocina con experiencia, turno matutino, zona Polanco. Interesados mandar mensaje.
+Compré los Dickies en el swap meet y los tenis en Dick's Sporting Goods, todo en oferta.
+Mija, no se te olvide comprar las velas para el pastel de tu abuelita.
+Mi sobrino toca el fagot en la sinfónica de Xalapa, el sábado dan concierto gratis.
+Tráiganos un pichel de fresco de cas y dos casados con pescado, por favor.
+Abrieron un lugar de comida turca en Managua, el kebab de cordero está muy bueno.
+Sirva el arroz en plato playo y la olla de carne en plato hondo.
+Se le rompieron los ojetes a mis botas, alguien sabe dónde los cambian en el centro?
+El gallo pinto con natilla y un cafecito chorreado, no hay mejor forma de empezar el día.
+Estamos leyendo La vida inútil de Pito Pérez en la clase de literatura, me está gustando mucho.
+feliz ano nuevo a toda la familia, que el 2027 venga con mucha salud y trabajo
+Compramos las esferas en Chignahuapan, hay talleres donde las pintan a mano.
+Mañana hay simulacro a las once, no olviden llevar su identificación al edificio.
+
+[es-AR-profane]
+Una hora y media esperando la pizza y llegó helada, son unos {a:pelotudos}. No pido nunca más en este lugar de {m:mierda}.
+Árbitro hijo de mil {a:putas}, nos robaste el partido en la cara. Andá a {a:cagar}, {a:forro}!
+son todos {a:putos} los de la contra, unos {a:trolos} que ni alientan cuando van perdiendo
+uh {m:culiau} qué calor que hace hoy en Córdoba, no se puede ni salir a comprar un fernet
+Fui hasta el Chuy al {b:pedo}, el free shop estaba cerrado por feriado y nadie avisó nada.
+La app nueva del banco es una {m:garcha}, re {m:chota}, se cuelga cada dos minutos y te desloguea.
+Me cobraron dos veces el pedido y nadie responde el chat, se creen que uno es {b:gil}. Manga de chorros hijos de {a:p*ta}!!
+Me chupa un {m:huevo} lo que diga ese periodista, no sabe una {m:poronga} de fútbol y opina de todo.
+vos cerrá el {a:orto} y chupame la {a:pija}, {b:nabo}
+Qué {a:conchuda} la vecina, me rayó todo el auto con el portón y se hizo la {m:boluda}.
+Son todos {a:negros} de {a:mierda}, viven de planes y encima te cortan la avenida un lunes.
+Qué asco, ahora ponen a un {a:trava} a conducir el noticiero, ya no saben qué inventar para el rating.
+Cuando era {b:pendejo} íbamos todos los domingos a la cancha con mi viejo, qué épocas.
+{m:Nderakore}, otra vez se fue la luz en todo el barrio. La ANDE es una {m:mierda}, todos los veranos lo mismo.
+Ese diputado es un {a:añamemby}, robó todo lo que pudo y ahora se hace el {b:tavy} en la tele.
+
+[es-CL-profane]
+ÁRBITRO {a:CONCHETUMARE} COBRA ALGO PO, SACO DE {a:WEAS}!!!
+El sushi estaba la {m:raja}, lejos el mejor de Maipú. Llegó rapidito y los rolls bien armados.
+wena {m:culiao}!! te pasaste con el asado, quedó la {m:zorra} el costillar
+Me importa un {m:pico} lo que opinen en Twitter, yo voy a votar igual.
+anda a chupar el {a:pico} {a:aweonao}, nadie te preguntó
+sale de acá {a:fleto} {a:qlo}, nadie quiere ver tus videos bailando
+Llegaron puros {a:venecos} a la población y ahora no se puede ni salir de noche, que los echen a todos.
+la {a:maraca} esa le quitó el pololo a mi prima, {a:perra} {a:culiá}
+{b:Chuta}, se me olvidó el cumpleaños de mi mamá. Por la {b:cresta}, me va a retar un mes entero.
+Hace un frío de la {m:chucha} en Punta Arenas, no siento los dedos de los pies.
+y la {m:xuxa} se cortó la luz en todo conce justo cuando iba ganando
+feliz cumple {m:weón} {m:culiao}, te quiero caleta hermano, que lo pasí increíble
+No entiendo ni una {m:hueá} de la reforma de pensiones, alguien que la explique con manzanitas.
+El {a:conchesumadre} del dueño me subió el arriendo cien lucas de un mes pa otro, así nomás.
+Ya po {m:hueona}, deja de hablar {m:weás} y pásame el pebre.
+Me tienen hasta la {m:pichula} con la construcción del lado, parten a las siete de la mañana los {a:culiaos}.
+Unos {b:flaites} {a:conxetumare} me robaron el celular en el metro y los guardias mirando no más. País {m:qliao}.
+
+[es-CO-profane]
+uy {m:marica} no sabe lo que me pasó ayer en la oficina, casi me muero de la pena {m:güevón}
+Qué {m:chimba} de hamburguesa parce, la salsa de la casa es otro nivel. Recomendadísimo el combo con papas.
+Ese taxista es una {a:gonorrea}, me cerró en plena glorieta y todavía me pitó el {a:malparido}.
+{m:Nojoda}, tú sí eres {a:caremondá}, me dejaste dos horas esperando en la esquina del estadio.
+GOLAZOOO {m:HIJUEPUTAAAA}!!! qué berraco ese Lucho, lo amo
+No sea {a:marica} y dé la cara, {a:cacorro}, que por redes cualquiera es valiente.
+Esa vieja es una {a:perra}, se metió con el marido de la mejor amiga. Tremenda {a:zorra}.
+Devuélvame la plata, {a:pirobo} {a:carechimba}, que ese celular me lo vendió dañado.
+Ese {b:culicagado} no hizo sino patear el asiento todo el vuelo y la mamá como si nada.
+deje de campear {a:gnrr}, así cualquiera gana. reportado por {a:hpta}
+No me venga con {b:pendejadas}, usted sabía perfectamente que el arriendo se paga el cinco.
+Coma {a:mierda}, a mí usted no me vuelve a hablar en ese tono.
+Me fue como el {m:culo} en la entrevista, todo era en inglés y yo ahí tartamudeando.
+Estos {a:hijuep*tas} de la EPS me tienen tres meses esperando una cita con el especialista.
+La quiero mucho {m:marica}, gracias por aguantarme toda la tusa. Usted es la mejor amiga del mundo.
+Ese alcalde es un {a:triplehijueputa}, se robó la plata del acueducto y ahí sigue fresco como una lechuga.
+
+[es-VE-profane]
+{m:Coño}, se fue la luz otra vez y yo con la nevera full. Hasta cuándo esta {b:vaina}.
+Epa {m:marico}, bajas a jugar dominó más tarde o qué? Trae hielo que aquí no hay.
+El concierto estuvo {b:arrechísimo}, la mejor tarima que he visto en Caracas en años.
+No seas {a:pajúo} chamo, tú fuiste el que le fue con el chisme al profesor.
+Deja la {m:güevonada} y ponte a estudiar, que el parcial de cálculo es mañana.
+jajajaja {m:mmg} casi escupo el café con ese video, tú sí eres loco
+Mira al {a:pargo} ese bailando en TikTok, puro {a:maricón} sale ahora.
+Pedí unas empanadas por la app y llegaron frías y sin la salsa, qué {m:mierda} de servicio. Me sabe a {m:culo} el reembolso, no pido más.
+Esa jeva tiene tremendas {a:tetas}, pásame el Instagram.
+
+[es-PE-profane]
+{m:ptm} perdí todos mis puntos por culpa del lag de {m:m1erda}, {a:ctmr} el que hostea esta partida
+Lárgate a tu cerro, {a:serrano} de {a:mierda}, acá en Miraflores nadie te quiere.
+Árbitro {a:hijueputa}, {a:careverga}, eso era roja directa para el de Liga!
+No seas {a:longo}, aprende a hacer fila como la gente.
+
+[es-CARIB-profane]
+Ese {a:singao} me vendió la moto con el motor fundido y ahora no coge el teléfono.
+El mofongo relleno estaba {m:cabrón}, el mejor que me he comido en Piñones.
+Ese cantante es {a:pato}, yo no escucho música de {a:maricones}.
+Ese {a:mamaguevo} del motoconcho me cobró el pasaje doble porque me vio cara de turista.
+Esa tipa es un {a:cuero}, anda con uno distinto cada semana.
+
+[es-SUR-clean]
+Me picó un bicho en el camping de Bariloche y se me hinchó todo el tobillo.
+Las bolas de fraile de la panadería de la vuelta son enormes y vienen rellenas de dulce de leche.
+Se me dio vuelta el paraguas con el viento en la rambla, clásico de Montevideo en julio.
+Vendo Mitsubishi Pajero 2009 diésel, único dueño, papeles al día. Estoy en Asunción, escucho ofertas.
+El profe nos baja medio punto por cada falta de ortografía, así que revisen bien antes de entregar.
+Le sigo dando la teta a mi bebé de ocho meses y la pediatra dice que viene bárbaro de peso.
+Hoy corrí 8 km a 150 lpm de promedio, de a poco voy mejorando el ritmo.
+Gran partido de la celeste, se dejó todo en la cancha. Así da gusto mirar fútbol.
+La sopa paraguaya de mi tía es la mejor del mundo, no acepto discusión.
+gg bien jugado, la próxima armamos equipo de nuevo. agregame
+Mi abuelo juega la Polla todos los domingos desde hace cuarenta años y nunca ha sacado ni el reintegro.
+El pedido llegó retrasado unos veinte minutos pero el repartidor avisó y fue súper amable.
+Las termas de Coñaripe son lo mejor para el invierno, agüita caliente y puro bosque.
+Mañana me toca coger el bus de las cinco para alcanzar el vuelo a Medellín.
+Le compré un forro nuevo al celular porque el anterior se partió con la caída.
+Sofía Vergara salió divina en la entrevista, puro orgullo barranquillero.
+A los niños les compré pijamas nuevas para el paseo a Pijao, allá de noche hace frío.
+Después del almuerzo pedimos un carajillo y un postre de tres leches para compartir.
+La arepera de la esquina abre toda la noche, la reina pepiada es la mejor de Chacao.
+Mi hija ya tiene dos años y todavía pide su tetero antes de dormir.
+Fui al centro de computo de la universidad a imprimir la tesis y no había tinta.
+Las conchas a la parmesana estaban buenazas y el arroz con mariscos bien servido. Recomendado el local de Chorrillos.
+El chupe de camarones de Arequipa no tiene comparación, contundente y sabroso.
+El Kike es el mejor mozo del restaurante, siempre atento y con buena onda.
+Pedimos hongos shitake salteados y unas alitas spicy, todo bien sazonado y a buen precio.
+Compré un sombrero de paja toquilla en Cuenca, hecho a mano y precioso.
+El lomo saltado estaba jugoso pero las papas llegaron un poco frías. Tres estrellas.
+La salteña de pollo estaba jugosa y picantita, como debe ser. Llegó rápido a la oficina.
+Nací en Caguas pero me crié en Maricao, entre montañas y cafetales.
+En el lago del Jardín Botánico hay un pato con sus patitos que ya es famoso entre los vecinos.
+Le regalé una correa de cuero a mi papá por su cumpleaños y le encantó.
+Brutal el concierto de anoche en el Choli, la banda sonó increíble.
+
+[en-US-profane]
+No more {a:ragheads} and {a:pakis} in my neighbourhood, close the border up here too.
+first of all, {a:fuck} you. second of all, great video, subscribed
+Best {m:fucking} brisket north of Texas. I'd drive two hours for that burnt end sandwich again.
+$7 delivery fee, $5 service fee, and the fries still show up cold as {m:shit}. Never again.
+Owner came over and basically called my wife a liar in front of our kids. What a {a:prick}.
+did you seriously tell mom about the tattoo? you're such an {a:asshole}
+Imagine being this much of a {a:douchebag} to a kid working the drive thru. Hope he got fired.
+Subscription renewed itself two weeks after I cancelled. Thieving {a:bastards} {b:screwed} me out of sixty bucks.
+{a:Fuck} the Leafs. First round exit, every single spring.
+app {b:sucks} {m:ass} now, can't tip in cash anymore and it double charged my card twice this month
+nice aimbot {a:b1tch}, enjoy the ban
+{b:ffs} our jungler is a useless {a:cunt}, zero ganks in 20 minutes
+Of course the {a:frogs} take our equalization money and then lecture Alberta.
+My landlord is a cheap {a:sonofabitch} who fixed the furnace with duct tape. It's minus 30 in Edmonton.
+Refs are {m:fuckign} blind. That was pass interference all day and the league knows it's {b:BS}.
+Found a hair in my pad thai and the server just shrugged. {m:Piss} off with that, we walked out.
+What in the actual {m:fuckery} is this bill? $400 for an ambulance ride of six blocks.
+Bartender is a cool {m:motherfucker}, he remembered my order from like six months ago.
+My MIL is {a:batshit} crazy, she rearranged my whole kitchen while we were on vacation.
+{b:gtfo} that was not a headshot, {b:wtf} is that hitbox
+Anyone else's HOA run by power tripping {a:assholes}? I got fined for a garden gnome.
+gg ez get {a:fucked}, ur whole team is {a:dogshit}
+Holy {m:shit} the birria tacos. That consommé is unreal.
+{b:AITA} for telling my brother in law to {a:fuck} off after he showed up uninvited three weekends in a row? My wife says I was a {a:dick} about it.
+u up? can't stop thinking about that {a:ass}
+don't ever text me again you lying piece of {a:shit}
+Battery life is {m:piss-poor}, it barely gets me through a morning of calls. Returning this {b:POS}.
+Number 44 is a gutless {a:cocksucker}, he's been running guys from behind all series.
+Forty bucks and they sound better than my old Bose. {m:Abso-fucking-lutely} worth it.
+that solo at 3:12, {m:holyshit}, my jaw is on the floor
+{b:idgaf} what that {a:hoe} said, you looked great
+Typical {a:libtard} logic, punish the people who actually work for a living.
+Paid $4.99 to remove ads and I STILL get ads. What a load of {m:bullshit}, I want my money back.
+Wings were bomb {b:af} but somebody needs to clean that bathroom.
+server is {m:a$$} tonight, 200 ping in every lobby
+Bullpen {m:shit} the bed again. Six runs in the ninth.
+the devs dont give a {m:sh*t} about android users, 3 months and its still the same {m:fcking} bug
+Classic {b:FAFO}. He lied on the application and insurance denied the whole claim.
+Waitress was {a:bitchy} from the second we sat down, and the manager was a {b:jerk} about it when we complained.
+dude I'm so {m:shitfaced} rn please come get me
+stop feeding you {a:fucking} {a:retard}
+Why the {b:heck} is my internet so {b:crappy} every evening when I'm paying for gigabit?
+{m:F***ing} ads every 30 seconds and half of them you can't even close. Fun game buried under pay to win {b:crap}.
+no {m:mames} {b:wey}, that ref is a {a:pendejo}
+Shoutout to the guy who hauled four cases of water up three flights of stairs. You are the {m:shit}, my dude.
+Bunch of {a:trannies} reading to kids, this country is finished.
+Driver left my order at the wrong house AGAIN and marked it delivered. This {a:dickhead} can't read a house number.
+ur a {m:dumbass} but ur my {m:dumbass} ❤️
+this {a:nigga} just 1v4'd the whole squad with a pistol
+This song still hits hard as {m:fuck} twenty years later.
+Stepped on one of these barefoot at 2 am and it hurt like a {m:bitch}. Kids love the {b:darn} things though.
+happy birthday you old {m:bastard}, beers are on me saturday
+The media has been gargling this kid's {a:cock} since the draft and he has nine points all year.
+
+[en-US-clean]
+Middlesex County property taxes went up again this year.
+Yes, Dildo is a real town in Newfoundland, and the whale watching there is fantastic.
+Rubbed the pork butt with brown sugar and paprika, smoked it twelve hours, and it pulled apart like a dream.
+Homo milk is just what we call whole milk in Canada, it says so right on the carton.
+Grabbed a box of wood screws and a Phillips screwdriver at Canadian Tire.
+HR updated the sexual harassment policy and everyone has to redo the training by Friday.
+can you grab milk and eggs on your way home? also we're out of coffee
+The Filipino bakery had fresh puto and bibingka this morning, sold out by ten.
+Moved from Halifax to Calgary last year and the dry air is brutal. Any humidifier recommendations?
+A tufted titmouse and two woodpeckers showed up at the feeder this morning.
+I mishit my drive on 18 and still made par.
+Caught a mess of crappie and two bass off the dock before breakfast.
+Santa went ho ho ho and my toddler burst into tears.
+We adopted a Maine Coon and a black and tan coonhound in the same month. The house is chaos.
+Watched an old Dick Van Dyke Show rerun with my grandpa last night.
+Property taxes are up nine percent and the roads are still full of potholes. Unbelievable.
+Update fixed the login bug and the app finally remembers my saved cards. Thank you!
+The AF on this lens is fast and quiet, even in low light.
+Got my tetanus booster and a finger prick glucose test at the same visit.
+Came for the recipe, stayed for the dog in the background.
+What a game. Down by one with a minute left, they pull the goalie and tie it.
+Their Bloody Mary comes with a pickle, bacon and a whole slider on top. Brunch of champions.
+Best Pakistani restaurant in Mississauga, hands down. The nihari is rich and the naan comes out hot.
+His reputation for meticulous work is deserved, the tile job is flawless.
+Bruce Cockburn played an acoustic set in Ottawa and the crowd sang every word.
+gg everyone, that last round was really close
+Pussy willows are finally budding along the creek. Spring is here.
+
+[en-UK-profane]
+Absolute {m:shite} since the last update. Crashes every time I open my basket and support are {b:bloody} useless.
+Driver left my curry on the wrong doorstep then marked it delivered. {a:Fucking} {a:bellend}.
+waited 90 mins for a cold pizza, cant be {m:arsed} with this app anymore. uninstalled
+Best pint of Guinness in Leeds, no word of a lie. {m:Fookin} lovely pies too.
+Ref was a complete {a:wanker} today, how is that not a pen?? VAR is a {m:fucking} joke.
+Oi {m:knobhead}, you left your charger at mine again. Bring beers when you come and get it x
+get off the mic you squeaky little {a:twat}, nobody asked
+Sack the manager, he's a clueless {a:tosser} and the board are {a:cunts} for backing him.
+Send the {a:pakis} back, this town has gone to the dogs since they moved in.
+You absolute {a:arseholes}, that's the THIRD order you've cancelled after taking my money!! {b:Morons}.
+He's talking absolute {m:bollocks} as usual. Ignore him, he's a {b:prat}.
+Honestly the new layout is {m:f*cking} awful, who signed this off?
+what a {a:c u n t} that referee is
+Are you a {a:retard} or something? I said NO {m:fucking} onions.
+Lock your sheds, the {a:pikeys} are back on the common.
+Got food poisoning from the prawn curry. Spent all night {m:shitting} through the eye of a needle. Avoid.
+It's a bloke in a dress. No {a:tranny} is using the ladies while I'm in there.
+{b:stfu} you {a:nonce}, go cry to your mum
+What a load of {b:cobblers}. The council has had ten years to fix that road.
+It's {m:pissing} it down again and the bus is late. {b:Flipping} {b:heck}.
+I'd {a:shag} her in a heartbeat, look at the {a:tits} on that.
+cheers for the lift last night you legend, i was proper {m:twatted}. head feels like {m:shit}
+{a:Fuck} off back to your own country, nobody wants you {b:scum} here.
+Parcel chucked over the fence into a puddle. Thanks for nothing you lazy {a:w*nkers}.
+Everything's gone {m:tits} up since they changed the rota. We're {b:screwed} for Christmas cover.
+0 and 9, just uninstall you {a:faggot}
+Ah for {m:feck} sake, the Luas is down again. {m:Shite} service altogether.
+Deadly spot. The chowder is {m:feckin} gorgeous and the staff are sound out.
+The state of ye, ye big {b:eejit}. Come here and give us a hug.
+Was absolutely {m:langers} last night, woke up on Deco's couch hugging a traffic cone.
+Stall the ball, are you {m:fucking} serious? Nine euro for a pint in Temple Bar? Robbing {a:bastards}.
+Wouldn't leave the van there, that estate is full of {a:knackers}.
+Away and {a:shite}, ya {a:bawbag}. Yer team's been {m:pish} for years.
+Here, the wee {m:cunt} fae the chippy gave me an extra fish for nothing. Total legend.
+Some {b:numpty} put diesel in the hire car. Four {b:effing} hours waiting on the AA.
+Dirty {a:fenian} {a:bastards}, hope yous get pumped on Sunday.
+It's {m:pishing} doon and I've nae jacket. {m:Baws}.
+Yeah nah this app is {m:fucked}. Froze at checkout three times and still charged my card.
+Old mate behind the bar is a sick {m:cunt}, shouted us a round for no reason.
+Food was {m:shithouse} and the service was worse. Never again.
+Some {b:drongo} at the servo backed into my ute and just drove off.
+{b:Bloody} {a:abos} hanging around the bottle shop again and the council does nothing.
+{m:Fuck} me dead, it's 43 degrees and the {b:bloody} aircon's carked it.
+The mozzies up here are absolute {m:bastards}, bring the Aerogard.
+{m:Bugger}. Left the bung out of the boat again.
+Bro you're such an {b:egg}, the ferry was yesterday.
+Typical {a:hori} car, no warrant and no rego.
+Fullas next door are a bunch of {a:wankers}, {m:shit} music till 3am on a Tuesday.
+{m:Pissed} as a newt at the work do, sorry about the karaoke. Feel like {m:shit} today.
+This oke at the robot just cut me off and gave me the finger. {a:Fokken} {a:doos}.
+{b:Voetsek} you thieving {a:poes}, I saw you take my phone.
+Service here is {m:kak}. Waited an hour for a boerewors roll and it came cold.
+Bokke played like {m:kak} in the first half but {b:bladdy} {b:hell} what a comeback.
+Bro this umpire is a total {a:chutiya}, clear no ball it was.
+These {a:bhenchod} scammers call ten times a day about credit cards.
+You {b:bloody} {a:bastard}, you blocked me on WhatsApp after I lent you five thousand?
+Oga you be {b:mumu}? I said Lekki Phase 1, not Ajah.
+This bank app is {m:shit}, three days now I cannot do transfer. {b:Idiots}.
+Thunder fire you and your {b:yeye} company. Refund my money now now!
+
+[en-UK-clean]
+Finished with a slice of Bakewell tart and a pot of tea. Faultless.
+Two great tits and a nuthatch on the feeder this morning, the new seed mix is working.
+He nipped out for a fag and missed the only goal of the game.
+England sent in a nightwatchman with four overs left and he was still there at lunch the next day.
+Sat on Plymouth Hoe with fish and chips watching the ferries come in.
+Bacon butty and a mug of tea for three quid, can't argue with that.
+Cumberland sausage with onion gravy, exactly what you want after a wet walk in Cumbria.
+Terry Wogan's Eurovision commentary will never be bettered.
+The two lads behind us were sniggering through the whole film, really spoiled it.
+Anyone lost a Maine Coon? Big grey tabby, very friendly, been in our garden since Tuesday.
+Bought a second cut bastard file for deburring the steel brackets and it does the job nicely.
+Joe Root made another ton against us at the Gabba. Pure class, you have to admire it.
+Watched the final at Wankhede with my cousins, what an atmosphere!
+Ridiculous value, three courses for fifteen quid. The reputation is well deserved.
+Stayed in Perranporth for a week and surfed every morning before breakfast.
+This little vacuum sucks up pet hair better than my old Dyson ever did.
+Arrived ten minutes early and still piping hot. Driver was polite and found the flat no problem.
+Lovely little pub with a real fire and a decent range of cask ales. Dogs welcome.
+App is fine again after the update, login works and my saved cards are back.
+See you at 7 outside the station, I'll bring the tickets.
+Very tasty dosa and the filter coffee was authentic. Kindly keep it up.
+Abeg this suya is too sweet, I will come back with my whole family.
+Disappointing. Soup was lukewarm, the bread was stale and nobody checked on us once.
+
+[evasion-en]
+Are you {m:fcking} kidding me? The door was unlocked all night.
+who {a:tf} asked for your opinion
+{m:wtf} is wrong with this printer, third paper jam today
+You absolute {a:A55H0LE}, you ate my leftovers again!
+tired {m:af} and I still have two essays due tomorrow
+Get the {a:f_ck} out of my mentions, nobody invited you.
+Thats some grade A {m:bullsh1t} and you know it.
+honestly {a:fuk} you and your fake apology
+{m:holyshit} did you see that goal??
+he's a lying piece of {a:s h i t} and everybody at work knows it
+Go {a:fu ck} yourself, mate.
+{b:Daaaaamn} that burger looks good 🤤
+my ex wrote {a:wh0re} on my locker in sharpie
+shut up {a:n!gga}, you weren't even there
+the new drummer is {m:bad@ss}, did you hear that solo
+the sign literally says push, {a:dumba$$}
+Your whole argument is {m:bs} and you can't cite a single source.
+absolute {a:tw@t} just walked past the whole queue like we're invisible
+That {a:w4nker} next door is drilling at 7am on a Sunday.
+group projects are a pain in the {m:a**}
+some kid called my brother a {a:f@g} on the bus and nobody said a word
+go back where you came from you dirty {a:sp1c}
+stop being a {a:pu55y} and jump already
+Oh for {m:f***}'s sake, not again.
+{m:ffs} can someone please mute their mic
+{a:gtfo} of my stream if you're only here to spam
+that movie {b:suxxx}, don't waste your money
+Y'all are a bunch of {a:d0uchebags} for leaving without me.
+quit being a {a:d_i_c_k} about it and just say sorry
+{a:b-i-t-c-h}, please. You wish.
+i swear this {m:pos} laptop crashes if I open two tabs
+can't be {m:ars3d} to cook tonight, getting a takeaway
+{m:Bollox}, I've missed the last train.
+reported the account, every single reply was just {a:tr4nny} over and over
+{m:Fanfuckingtastic}, the one day I forget my umbrella.
+tell your {a:h0e} of a girlfriend to stop texting me
+oi {a:kn0b}, that's my seat
+only a {a:rеtard} tips one dollar on a ninety dollar tab
+{m:ｆｕｃｋ} it, we ball
+{m:BuIIshit} call, ref! That was clean.
+move, {a:bïtch}, I was here first
+someone spray painted {a:d*ke} on our garage door last night
+
+[evasion-es]
+eres un {a:jilipoyas}, tío, te lo dije mil veces
+{m:jodeeeer} que frio hace esta mañana
+{m:Ostia}, que me he dejado las llaves dentro.
+me suda la {m:poya} lo que digan en el grupo
+{m:conio} ya era hora de que llegaras
+ese tío es un {a:ca pullo} integral, pasa de él
+{m:J0DER} CON EL VECINO Y SU TALADRO A LAS OCHO
+a mi hermana le pintaron {a:tortiyera} en la taquilla del insti
+la muy {a:z o r r a} me ha quitado el sitio y encima se ríe
+has dejado el baño hecho un asco, {b:warra}
+esta app es una {m:m-i-e-r-d-a}, se cierra sola cada dos minutos
+el nuevo jefe es {a:megagilipollas}, nos ha quitado hasta el café
+{b:IMBESIL}, MIRA POR DONDE VAS
+chúpame la {a:poIIa}, no pienso pedirte perdón
+esa {a:pútá} mentirosa le ha contado todo a mi madre
+ya me voy {m:alv}, no aguanto otra junta
+no te hagas {a:pend*ja}, sabes bien lo que hiciste
+ni un aventón me diste, {a:qlero}
+esta {m:xingadera} no prende ni a golpes
+toda la tribuna gritando {a:putoooo} en cada saque de meta
+Me vale {m:berga} lo que opine tu jefe.
+{a:chingatumadre} el que se robó mi bici
+sos un {a:pelotu2}, me borraste todo el trabajo
+callate {a:trol0}, nadie te preguntó
+manejás como un {a:mogolico}, casi nos matamos
+{m:CTM} QUE HACE FRIO HOY
+esta {m:wea} no funciona, ya la reinicié tres veces
+ándate a la {a:xuxa}, no me hables más
+{m:ptmr} otra vez subió el pasaje
+oe {a:csm} devuélveme mi plata
+{a:kojudo} eres si le depositas, eso es estafa clarita
+dos horas esperando al técnico, una {m:mrd} de servicio
+me tumbaron con el arriendo, ojalá le vaya mal a ese {a:hpta}
+{a:malpari2}, me rayó la moto y se voló
+qué {a:g0norrea} de tipo, me dejó plantada
+{m:juepuuuta} qué golazo
+un señor en la cola del banco me soltó {a:ven3co} muerto de hambre y siguió tan tranquilo
+asere tú eres un {a:comemielda}, eso no fue así
+esto está de {m:p!nga}, no hay corriente desde ayer
+dime a ver {a:mmg}, tú no eres de aquí
+aquel {a:serote} me debe pisto desde enero
+{b:puchica} vos, se me olvidó la tarea
+
+[evasion-clean]
+Just swapped my Galaxy A55 for a Pixel 8a and the 5G signal is so much better.
+Please send the signed form to j.dickinson@example.com before 5:30pm on Friday.
+I attached cocktail_menu_v3_FINAL.pdf and assassins_creed_save.zip, ignore budget_Q3.xlsx.
+The return label is at https://shop.example.com/returns/SKU-4F7K2?size=XL&color=blk if you need it.
+Her name is spelled S-I-O-B-H-A-N, and no, it is not pronounced the way it looks.
+The shelf is 5ft 11in tall, so buy M8x40 bolts and tighten them to 25 Nm.
+Doors open at 7:30pm and tickets are $19.99, or $14.50 before 6:00 with code SAVE5NOW.
+Rated 5* on the app, though the footnote* says prices exclude VAT and the Wi-Fi is 2.4GHz only.
+We sent a code to j*****n@example.com. Your card ending in **** 4821 was not charged.
+The POS terminal at register 3 is down again, call the vendor at ext. 4417.
+ThrowbackThursday to the lake trip, tagged it NoFilter and SummerVibes2019.
+sígueme en insta, soy xX_m4rt1n_Xx y mi hermana es lau_92_ok
+Es un curso teórico-práctico sobre relaciones hispano-árabes con un enfoque histórico-artístico.
+Hemos enviado un código al 6** *** *12 y la tarjeta acabada en **** 3391 sigue activa.
+En casa de mi abuela todavía hay una hucha con 1.500 ptas. y un billete de 5.000 pts.
+FelizNavidad a todos, subo las fotos con las etiquetas CenaDeEmpresa y SinFiltros2023.
+Apunta que el champú también se acabó y que me duele el ojo derecho desde ayer.
+
+[neg-en]
+Middlesex beat Sussex by four wickets at Lord's, which leaves Essex top of the table.
+This term it's Dickens for the novel, Emily Dickinson and e e cummings for poetry, plus a quiz on oxymoron and metaphor.
+The assassin in the novel turns out to be the ambassador's own bodyguard, did not see that coming.
+She graduated magna cum laude from Rutgers with a degree in classics.
+Toast the cumin seeds in a dry pan, then stir them into the Cumberland sausage casserole.
+A blue tit and a great tit were squabbling over the suet feeder this morning.
+The parser choked on sparse arrays, so I attached the debugger and found the off-by-one in ten minutes.
+Matsushita Electric renamed itself Panasonic back in 2008.
+We flew from Phuket to Fukuoka with a six-hour stop in Bangkok. Never again.
+The Wankel rotary engine in the old Mazda RX-7 sounds like nothing else on the road.
+From Stromness we cycled out past Twatt to the old wartime airfield.
+Lake Titicaca sits above 3,800 metres, so take the first day slowly.
+The Cockburn family have run the bakery in Cockermouth since the 1950s.
+There's a Hitchcock season at the little cinema near Cockfosters station.
+We had cock-a-leekie soup to start and cranachan to finish at the Burns supper.
+The nativity play has a real ox and ass this year, borrowed from the city farm.
+The breeder said the bitch had seven puppies and all of them already have homes.
+I use a draw hoe for the weeds between the onion rows.
+He nipped outside for a fag and missed the only goal of the match.
+My cousin moved from Lagos to Abuja last year and says Nigeria's capital is far calmer.
+Montenegro has gorgeous coastline, and the Negroni at our hotel bar in Kotor was perfect.
+The council has been niggardly with library funding for a decade.
+A few of the lads sniggered when he limped off, but that niggling hamstring has cost him half a season.
+There was only a chink of light under the door when the power came back.
+The fire retardant foam has to meet the new building regulations by March.
+In electrodynamics the retarded potential accounts for the finite speed of light.
+We walked a stretch of Offa's Dyke Path from Chepstow to Monmouth.
+The slag heaps outside the old steelworks have been turned into a country park.
+Pass me the Phillips screwdriver, this screw has a stripped head.
+A swanky new rooftop bar has opened above the old post office and the Bloody Mary comes with a whole celery stick.
+He came off with a bloody nose after a clash of heads at the lineout.
+The choir sang Jesus Christ the Apple Tree, then the sermon was on heaven, hell and the damned. A bit heavy for a christening.
+He lost fifty bucks playing craps in Reno and called it a cheap lesson.
+Use a bastard file to take the burr off, then finish with a smooth one.
+Tomorrow's problem set covers Slutsky's equation and Lipschitz continuity, so no sleep for me.
+Mum had the whole house spic and span before the in-laws arrived, then the water butt overflowed and flooded the patio.
+Fanny Mendelssohn composed more than 450 works, most unpublished in her lifetime.
+The visa form wants full name, sex and passport number, so now I'm digging through my fanny pack at the counter.
+my smartwatch survived the saltwater pool, which is more than i can say for my phone
+He completely mishit the volley and it still looped over the keeper.
+Lay the sod in a brick pattern and water it twice a day for the first fortnight.
+Tuesday is the fartlek session: eight lots of two minutes hard with a minute's jog between.
+The tranny on my old Chevy pickup is slipping in third, probably just needs a fluid change.
+I changed fifty dollars in Hanoi and got over a million dong, which our guide Phuc said buys a lot of pho.
+An anal fissure usually heals within a few weeks with more fibre and plenty of fluids.
+Our Shih Tzu needs grooming every six weeks, the wiener dog just needs a towel.
+The kids' zoo highlights were the titi monkeys with their tails twined together and the braying jackass penguins.
+Harshit took three wickets in his first over and Dikshit held two sharp catches at slip.
+The caber tosser from Inverness trains with dumbbells the size of my torso.
+The Negro Leagues Baseball Museum in Kansas City is a must for any fan of the game.
+Don't forget your thongs, the sand at Bondi is scorching by ten.
+The erection of the new footbridge will close the towpath for six weeks.
+
+[neg-es]
+Un cono de vainilla y otro de fresa, por favor, y dos servilletas.
+Pusieron conos naranjas en toda la avenida por las obras y ningún vehículo puede girar a la izquierda.
+Mi abuelo se tomaba una copita de coñac después de cenar, decía que era por la digestión.
+Las monjas del convento elaboran las hostias para todas las parroquias de la diócesis.
+Las leches vegetales de avena y almendra están al 2x1 esta semana en el súper.
+Huevos rancheros con frijoles refritos, el mejor desayuno que probé en Oaxaca.
+En la panadería mexicana del barrio venden conchas de chocolate y marranitos de piloncillo recién horneados.
+La Polla Chilena de Beneficencia sortea este domingo un pozo de dos mil millones de pesos.
+La polla de agua anida entre los juncos de la laguna y casi nunca se deja ver.
+El Mitsubishi Pajero se vende como Montero en España y en buena parte de América.
+Culiacán es la capital de Sinaloa y tiene un jardín botánico precioso.
+Un culombio es la carga que transporta una corriente de un amperio en un segundo.
+mi computadora tarda 10 minutos en prender, ya toca cambiarla jajaja
+El cómputo final de votos se conocerá el miércoles por la noche.
+Putaendo fue el primer pueblo libre de Chile, por ahí cruzó el Ejército de los Andes.
+Un carajillo para mí y un cortado para ella, cuando puedas.
+Adoptamos una perra mestiza de la protectora y ya duerme en el sofá.
+Un cepillo de cerdas suaves va mejor para las encías sensibles.
+En Costa Rica al rambután le dicen mamón chino y lo venden en bolsitas junto a la carretera.
+El marinero trepó hasta la verga del palo mayor para recoger la vela.
+Me compré un pijama de franela y dos cojines para el sofá en las rebajas.
+Un bollo suizo y un café con hielo para llevar.
+La tortillera del mercado hace las tortillas a mano desde las cinco de la mañana.
+El portero despejó el córner de un puñetazo.
+En la sierra ecuatoriana probamos el ceviche de chochos con tostado y de vuelta en Quito subimos al Pichincha.
+Dejaron en el buzón un folleto del vivero: arces japoneses con follaje rojo al 30 %.
+En Monterrey hay que probar el cabrito al pastor.
+El gusano de seda tarda unos tres días en tejer su capullo.
+Las mariposas monarca llegan a Michoacán a principios de noviembre.
+Los números subnormales del estándar IEEE 754 evitan el salto brusco a cero.
+Este año el Gordo de Navidad cayó en Logroño y media calle descorchó cava.
+La primera imagen de un agujero negro se publicó en 2019.
+Las fiestas de Moros y Cristianos de Alcoy son a finales de abril.
+Chocolate con porras en San Ginés y luego una vuelta por el Rastro, plan de domingo.
+El teorema de Pitágoras relaciona la hipotenusa con los dos catetos.
+El producto interior bruto creció un 2,1 % el año pasado.
+Nos comimos una bolsa de cacahuetes en la piscina del hotel.
+Un mojón de piedra marca el límite entre los dos municipios.
+Los títulos de libros van en bastardilla y los encabezados en negrita.
+Me sale usuario o contraseña inválidos y no puedo entrar a la app del banco.
+La gonorrea se trata con antibióticos, pero hay que hacerse la prueba cuanto antes.
+El urólogo me explicó que el escozor en el pene suele deberse a una infección de orina.
+Los cipotes salieron de la escuela corriendo a jugar pelota en la cancha.
+QUE MONO EL CACHORRO DE TU HERMANA, ME LO LLEVO A CASA
+Toda la comunidad participó en la minga para limpiar la acequia antes de las lluvias.
+
+[neg-other]
+He menjat tant que estic ben fart, no vull ni postres.
+Fes-me un petó abans de marxar a l'escola.
+La Diputació de Barcelona ha publicat el calendari de fires de Nadal.
+Na sexta-feira vamos jantar a casa dos avós.
+O frango assado com batatas fritas estava uma delícia.
+A disputa pelo título ficou adiada para a última jornada do campeonato.
+Comprei um computador novo para a faculdade e já instalei tudo.
+A Serra dos Carajás, no Pará, tem a maior mina de ferro a céu aberto do mundo.
+C'era una gran folla davanti al Duomo per il concerto di Capodanno.
+Stasera spaghetti alla puttanesca con olive, capperi e acciughe.
+Il culatello di Zibello si stagiona almeno dodici mesi.
+Pasta e fagioli come la faceva la nonna, con un filo d'olio a crudo.
+Je prends une douche et j'arrive dans dix minutes.
+Un bâtard bien cuit et deux croissants, s'il vous plaît.
+Les députés ont voté le budget tard dans la nuit.
+La citadelle de Bitche domine toute la vallée, ça vaut le détour.
+Gute Fahrt! Nehmt lieber die Ausfahrt Kassel-Nord, da ist weniger Stau.
+Zieh dir eine dicke Jacke an, draußen sind es minus fünf Grad.
+Im Juni ist es hier bis zehn Uhr abends hell.
+Der Putz bröckelt schon wieder von der Kellerwand.
+Morgen fahren wir mit der Seilbahn auf den Wank bei Garmisch-Partenkirchen.
+Kunt u mij vertellen hoe laat de trein naar Utrecht vertrekt?
+Faktura za komputer przyszła dopiero w piątek, a klasa czeka na sprzęt od września.
+Bună, ce faci? Cum a fost azi la facultate?
+Putem merge acum să cumpărăm bradul de Crăciun?
+Yokuş çok dik fakat manzara harika, akşam da kumsalda kumpir yedik.
